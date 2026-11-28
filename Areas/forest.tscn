@@ -2502,7 +2502,7 @@ text = "Need Key."
 position = Vector2(3448, 600)
 
 [node name="FromDrop" type="Marker2D" parent="." unique_id=1808679349]
-position = Vector2(357, 320)
+position = Vector2(264, 696)
 
 [node name="Label" type="Label" parent="." unique_id=1052461571]
 offset_left = 3367.0
@@ -2515,12 +2515,10 @@ text = "Press E to interact!"
 [node name="UpgradePickup" parent="." unique_id=702739754 instance=ExtResource("14_ccq44")]
 position = Vector2(415, 714)
 custom_text = "Double Jump"
-tutorial_title = ""
-tutorial_text = ""
-tutorial_action = &""
 
-[node name="outofbound" type="Area2D" parent="." unique_id=586726113]
+[node name="outofbound" type="Area2D" parent="." unique_id=586726113 node_paths=PackedStringArray("respawn_point")]
 script = ExtResource("15_8d8mp")
+respawn_point = NodePath("../FromDrop")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="outofbound" unique_id=1776503681]
 position = Vector2(-489, 692)

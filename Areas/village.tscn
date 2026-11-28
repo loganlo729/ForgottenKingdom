@@ -1561,6 +1561,7 @@ sources/0 = SubResource("TileSetAtlasSource_irucd")
 sources/1 = SubResource("TileSetAtlasSource_gnv2q")
 
 [sub_resource type="Gradient" id="Gradient_57l5p"]
+offsets = PackedFloat32Array(0.35407725, 0.7918455)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_dqw1c"]
 gradient = SubResource("Gradient_57l5p")
@@ -3289,41 +3290,33 @@ position = Vector2(3304, 0)
 texture = ExtResource("2_57l5p")
 
 [node name="Light" parent="background" unique_id=1474899544 instance=ExtResource("3_5g61j")]
-position = Vector2(1952, 272)
+position = Vector2(1304, 288)
+
+[node name="Light4" parent="background/Light" unique_id=660566640 instance=ExtResource("3_5g61j")]
+position = Vector2(3304, 8)
+
+[node name="Light2" parent="background/Light" unique_id=837413804 instance=ExtResource("3_5g61j")]
+position = Vector2(1080, -16)
+
+[node name="Light3" parent="background/Light" unique_id=178863803 instance=ExtResource("3_5g61j")]
+position = Vector2(2216, -16)
+
+[node name="Light5" parent="background/Light" unique_id=84402786 instance=ExtResource("3_5g61j")]
+position = Vector2(4352, 16)
+
+[node name="Light6" parent="background/Light" unique_id=1942797112 instance=ExtResource("3_5g61j")]
+position = Vector2(5048, 0)
 
 [node name="Sun" type="PointLight2D" parent="background" unique_id=1016688167]
-position = Vector2(2664, -800)
+position = Vector2(2984.0002, -592)
 scale = Vector2(118.81251, 38.25)
 color = Color(1, 0.94509804, 0.7607843, 1)
+energy = 0.38
 texture = SubResource("GradientTexture2D_dqw1c")
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="background" unique_id=1509403447]
 position = Vector2(184, 280)
 sprite_frames = SubResource("SpriteFrames_bcdew")
-
-[node name="Light2" parent="background" unique_id=660566640 instance=ExtResource("3_5g61j")]
-position = Vector2(896, 272)
-
-[node name="Light7" parent="background/Light2" unique_id=1556555823 instance=ExtResource("3_5g61j")]
-position = Vector2(2352, 0)
-
-[node name="Light5" parent="background/Light2" unique_id=871827411 instance=ExtResource("3_5g61j")]
-position = Vector2(3816, 0)
-
-[node name="Light4" parent="background/Light2" unique_id=1541258406 instance=ExtResource("3_5g61j")]
-position = Vector2(3144, 0)
-
-[node name="Light6" parent="background/Light2" unique_id=2045143572 instance=ExtResource("3_5g61j")]
-position = Vector2(4720, 0)
-
-[node name="Light2" parent="background/Light2" unique_id=633279843 instance=ExtResource("3_5g61j")]
-position = Vector2(5456, 0)
-
-[node name="Light3" parent="background/Light2" unique_id=800576786 instance=ExtResource("3_5g61j")]
-position = Vector2(432, -8)
-
-[node name="NPC1" parent="background/Light2" unique_id=2018652998 instance=ExtResource("8_gcb0a")]
-position = Vector2(871, 24)
 
 [node name="Well" type="Sprite2D" parent="background" unique_id=1960206185]
 position = Vector2(2032, 288)
@@ -3347,7 +3340,7 @@ position = Vector2(2608, 304)
 color = Color(0.101960786, 0.16470589, 0.1254902, 1)
 
 [node name="LightRay" type="Sprite2D" parent="." unique_id=1075076695]
-position = Vector2(2672, -360)
+position = Vector2(2680, -304)
 texture = ExtResource("9_noj58")
 
 [node name="NPC2" parent="." unique_id=6717128 instance=ExtResource("10_gcb0a")]

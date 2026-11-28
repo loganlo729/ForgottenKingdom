@@ -3,11 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://bawpdpmeqfg54" path="res://Assets/Area1/GothicVania-town-files/PNG/environment/props-sliced/street-lamp.png" id="1_hepd3"]
 
 [sub_resource type="Gradient" id="Gradient_govv2"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_dqw1c"]
 gradient = SubResource("Gradient_govv2")
-fill_from = Vector2(0.508547, 1)
-fill_to = Vector2(0.5, 0.017094018)
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
 
 [node name="Light" type="Area2D" unique_id=660566640]
 

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://22p3pkmqgbpi"]
+
+[ext_resource type="Script" uid="uid://bf15m0yy3da4l" path="res://Scripts/big_spike.gd" id="1_ggkki"]
+[ext_resource type="Texture2D" uid="uid://kskdwxvvhpr3" path="res://Assets/Area1/Demo/Spikes.png" id="2_udhpd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqw1c"]
+size = Vector2(170, 48)
+
+[node name="BigSpike" type="Area2D" unique_id=1967584181]
+script = ExtResource("1_ggkki")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=24168698]
+position = Vector2(16, 24)
+scale = Vector2(2, 2.5)
+texture = ExtResource("2_udhpd")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1646943111]
+position = Vector2(80, 24)
+scale = Vector2(2, 2.5)
+texture = ExtResource("2_udhpd")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=2112060454]
+position = Vector2(144, 24)
+scale = Vector2(2, 2.5)
+texture = ExtResource("2_udhpd")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1573972727]
+position = Vector2(112, 24)
+scale = Vector2(2, 2.5)
+texture = ExtResource("2_udhpd")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1045939677]
+position = Vector2(48, 24)
+scale = Vector2(2, 2.5)
+texture = ExtResource("2_udhpd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=384142077]
+position = Vector2(75, 24)
+shape = SubResource("RectangleShape2D_dqw1c")
