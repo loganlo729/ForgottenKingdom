@@ -22,6 +22,6 @@ texture = ExtResource("1_hepd3")
 position = Vector2(0, -40)
 scale = Vector2(3.0587122, 2.5757577)
 color = Color(1, 1, 0.34901962, 1)
-energy = 3.73
+energy = 1.63
 texture = SubResource("GradientTexture2D_dqw1c")
 texture_scale = 1.65

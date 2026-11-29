@@ -1,6 +1,7 @@
 extends Area2D
 
 @export var idle_interval := 20.0
+var stay_pending := false
 
 var intro: Array = [
 	"Chief: Child... is that a living soul from the world above?",
@@ -15,6 +16,23 @@ var done_lines: Array = [
 # Each stage must be fully asked before the next one appears.
 var stages: Array = [
 	[
+		{"ask": "What are these giant walls around us?", "answer": [
+			"You: What are these giant walls around us?",
+			"Chief: Those walls are what keep us alive, child.",
+			"Chief: They are magic, and they hide us from what hunts us.",
+			"Chief: But magic like that has a price. Many of our people sacrificed themselves to build them.",
+			"Chief: Every stone is a life we honor."
+		]}
+	],
+	[
+		{"ask": "How is there light down here?", "answer": [
+			"You: How is there light down here?",
+			"Chief: There was already a deep cave here, with light shining into it.",
+			"Chief: When we raised the walls, we left an opening at the very top, just for the light.",
+			"Chief: The magic hides that opening from our hunter, so only the light passes through."
+		]}
+	],
+	[
 		{"ask": "Why are you all hiding down here?", "answer": [
 			"You: Why are you all hiding down here?",
 			"Chief: We are not hiding from the cold, child.",
@@ -22,32 +40,34 @@ var stages: Array = [
 			"Chief: So we fled beneath the earth, where it could not find us."
 		]}
 	],
-	[
-		{"ask": "What are these giant walls around us?", "answer": [
-			"You: What are these giant walls around us?",
-			"Chief: Those walls are what keep us alive, child.",
-			"Chief: They are magic, and they hide us from the demon.",
-			"Chief: But magic like that has a price. Many of our people sacrificed themselves to build them.",
-			"Chief: Every stone is a life we honor."
-		]},
-		{"ask": "How is there light down here?", "answer": [
-			"You: How is there light down here?",
-			"Chief: There was already a deep cave here, with light shining into it.",
-			"Chief: When we raised the walls, we left an opening at the very top, just for the light.",
-			"Chief: The magic hides that opening from the demon, so only the light passes through."
-		]}
-	],
-	[
+		[
 		{"ask": "I killed the demon.", "answer": [
 			"You: Chief... the demon is dead.",
 			"You: I found the key, opened the great door, and fought it at the gate. In the end, it fell.",
 			"Chief: ...What did you say, child?",
 			"Chief: Then the sacrifices were not in vain.",
 			"Chief: You have freed us. The last of our people can finally leave the underground.",
-			"Chief: We will see the sun again because of you."
+			"Chief: We will see the sun again because of you.",
+			"Chief: Now we can return to the surface and rebuild our homes.",
+			"Chief: Our children will grow up under open skies, not stone walls.",
+			"Chief: We will plant fields, light fires, and live in peace once more.",
+			"Chief: Thank you, child. Our people will never forget you."
+		]}
+	],
+	[
+		{"ask": "I'll stay here a little longer.", "stay": true, "answer": [
+			"You: I'd like to stay here a little longer.",
+			"Chief: Of course, child. Take all the time you need.",
+			"Chief: Speak to me again when you are ready."
+		]},
+		{"ask": "Let's go up to the surface together.", "end": true, "answer": [
+			"You: Let's go up to the surface together.",
+			"Chief: Yes, child. Walk with us.",
+			"Chief: Let us see the sun once more."
 		]}
 	]
-]
+	]
+
 
 enum State { IDLE, TALKING, CHOOSING }
 var state := State.IDLE
@@ -113,11 +133,21 @@ func _next_line() -> void:
 	index += 1
 	if index < current_lines.size():
 		$DialogueBox/Panel/Text.text = current_lines[index]
-	elif finished:
+	elif stay_pending:
+		stay_pending = false
 		_end_dialogue()
+	elif finished:
+		_start_ending()
 	else:
 		_show_choices()
 
+func _start_ending() -> void:
+	state = State.IDLE
+	player_inside = false
+	await get_tree().create_timer(1.5).timeout
+	get_tree().change_scene_to_file("res://Areas/ending.tscn")
+	
+	
 func _show_choices() -> void:
 	state = State.CHOOSING
 	$DialogueBox.visible = true
@@ -138,15 +168,20 @@ func _show_choices() -> void:
 	choices.get_child(0).grab_focus()
 
 func _pick(option: Dictionary) -> void:
+	if option.get("stay", false):
+		stay_pending = true
+		_start_lines(option["answer"])
+		return
 	asked.append(option["ask"])
-	if asked.size() >= stages[stage].size():
+	if option.get("end", false):
+		finished = true
+	elif asked.size() >= stages[stage].size():
 		stage += 1
 		asked.clear()
-		if stage >= stages.size():
-			finished = true
 	_start_lines(option["answer"])
 
 func _end_dialogue() -> void:
+	stay_pending = false
 	state = State.IDLE
 	$DialogueBox.visible = false
 	$Prompt.visible = player_inside

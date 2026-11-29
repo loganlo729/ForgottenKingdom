@@ -3308,7 +3308,7 @@ position = Vector2(4352, 16)
 position = Vector2(5048, 0)
 
 [node name="Sun" type="PointLight2D" parent="background" unique_id=1016688167]
-position = Vector2(2984.0002, -592)
+position = Vector2(2888, -680)
 scale = Vector2(118.81251, 38.25)
 color = Color(1, 0.94509804, 0.7607843, 1)
 energy = 0.38
@@ -3340,7 +3340,7 @@ position = Vector2(2608, 304)
 color = Color(0.101960786, 0.16470589, 0.1254902, 1)
 
 [node name="LightRay" type="Sprite2D" parent="." unique_id=1075076695]
-position = Vector2(2680, -304)
+position = Vector2(2696, -264)
 texture = ExtResource("9_noj58")
 
 [node name="NPC2" parent="." unique_id=6717128 instance=ExtResource("10_gcb0a")]
