@@ -2,18 +2,19 @@
 
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_b3pw4"]
 [ext_resource type="Script" uid="uid://dqq136f1bfmtd" path="res://Areas/boss_ground.gd" id="1_i1f5r"]
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="2_b3pw4"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="2_b3pw4"]
 [ext_resource type="PackedScene" uid="uid://c1leagcb8eql6" path="res://Enemy/demon_boss_v2.tscn" id="3_qa152"]
 [ext_resource type="Texture2D" uid="uid://d1egr71jch3b5" path="res://Assets/hell/hell_floor.png" id="5_7t6k5"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bl8mu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bl8mu"]
-size = Vector2(591.5, 58.5)
+size = Vector2(845.75, 58.5)
 
 [node name="BossArena" type="Node2D" unique_id=1038139850]
 
 [node name="UiLayer" parent="." unique_id=886883731 instance=ExtResource("1_b3pw4")]
+visible = false
 
 [node name="BossGround" type="StaticBody2D" parent="." unique_id=334029756]
 collision_layer = 8
@@ -22,7 +23,7 @@ physics_material_override = SubResource("PhysicsMaterial_bl8mu")
 script = ExtResource("1_i1f5r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossGround" unique_id=1406932981]
-position = Vector2(295, 30)
+position = Vector2(422.125, 30)
 shape = SubResource("RectangleShape2D_bl8mu")
 
 [node name="Player" parent="." unique_id=1904947197 instance=ExtResource("2_b3pw4")]
@@ -30,11 +31,11 @@ position = Vector2(106, -18)
 collision_mask = 15
 
 [node name="DemonBossV2" parent="." unique_id=606269949 instance=ExtResource("3_qa152")]
-position = Vector2(848, -64)
+position = Vector2(482, -62)
 
 [node name="HellFloor" type="Sprite2D" parent="." unique_id=1852265378]
-position = Vector2(619.25, 30)
-scale = Vector2(1.5636019, 0.7837838)
+position = Vector2(421.62503, 29)
+scale = Vector2(1.0639168, 0.7837838)
 texture = ExtResource("5_7t6k5")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=390628874]
