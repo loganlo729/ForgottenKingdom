@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bk6smis765iaa" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Assets/Interior-01.png" id="6_q7iy4"]
 [ext_resource type="Texture2D" uid="uid://bp7l0rre57kdb" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Assets/Hive.png" id="7_7hlwi"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="8_1jxmk"]
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="9_qlc82"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="9_qlc82"]
 [ext_resource type="PackedScene" uid="uid://b2cls4cd6d2r8" path="res://Enemy/bomb_bird.tscn" id="13_0cv4k"]
 [ext_resource type="Script" uid="uid://cned7ein62ux8" path="res://Areas/out_of_bounds.gd" id="14_7g8qh"]
 [ext_resource type="Script" uid="uid://cw075rjamqtc1" path="res://Scripts/forest_drop.gd" id="14_t8ain"]
@@ -3519,7 +3519,7 @@ next_scene = "uid://oej7tu3r8j32"
 spawn_name = "FromDrop"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ForestDrop" unique_id=2044534503]
-position = Vector2(2611.7354, 602.6644)
+position = Vector2(2567.8406, 628.7764)
 shape = SubResource("RectangleShape2D_dqw1c")
 
 [node name="Bee" type="CharacterBody2D" parent="." unique_id=1198836594]
