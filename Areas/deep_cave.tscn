@@ -2519,11 +2519,11 @@ position = Vector2(1440, -752)
 rotation = 3.1415927
 
 [node name="Spike9" parent="Spike" unique_id=2067165292 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -936)
+position = Vector2(1441, -943)
 rotation = 3.1415927
 
 [node name="Spike11" parent="Spike" unique_id=793194744 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -1128)
+position = Vector2(1445, -1154)
 rotation = 3.1415927
 
 [node name="Spike12" parent="Spike" unique_id=1441331323 instance=ExtResource("8_05apr")]
@@ -2535,65 +2535,15 @@ position = Vector2(1440, -1696)
 rotation = 3.1415927
 
 [node name="Spike7" parent="Spike" unique_id=749188933 instance=ExtResource("8_05apr")]
-position = Vector2(1312, -856)
+position = Vector2(1313, -874)
 
 [node name="Spike8" parent="Spike" unique_id=1533368428 instance=ExtResource("8_05apr")]
 position = Vector2(1312, -1064)
 
 [node name="Spike10" parent="Spike" unique_id=38321051 instance=ExtResource("8_05apr")]
-position = Vector2(1312, -1256)
+position = Vector2(1312, -1278)
 
 [node name="Spike13" parent="Spike" unique_id=1158476219 instance=ExtResource("8_05apr")]
-position = Vector2(1304, -1584)
-
-[node name="Spike2" parent="." unique_id=683865046 instance=ExtResource("8_05apr")]
-position = Vector2(-1608, 408)
-
-[node name="Spike2" parent="Spike2" unique_id=1199945554 instance=ExtResource("8_05apr")]
-position = Vector2(176, -96)
-rotation = -3.1415925
-
-[node name="Spike3" parent="Spike2" unique_id=912886067 instance=ExtResource("8_05apr")]
-position = Vector2(224, -616)
-rotation = -3.1415925
-
-[node name="Spike4" parent="Spike2" unique_id=897830861 instance=ExtResource("8_05apr")]
-position = Vector2(-7.999999, -327.99997)
-rotation = -0.073303826
-
-[node name="Spike5" parent="Spike2" unique_id=1472292367 instance=ExtResource("8_05apr")]
-position = Vector2(1264.0001, -624)
-
-[node name="Spike6" parent="Spike2" unique_id=821371355 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -752)
-rotation = 3.1415927
-
-[node name="Spike9" parent="Spike2" unique_id=1508611293 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -936)
-rotation = 3.1415927
-
-[node name="Spike11" parent="Spike2" unique_id=115236296 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -1128)
-rotation = 3.1415927
-
-[node name="Spike12" parent="Spike2" unique_id=1540376436 instance=ExtResource("8_05apr")]
-position = Vector2(1448, -1408)
-rotation = 3.1415927
-
-[node name="Spike14" parent="Spike2" unique_id=93170707 instance=ExtResource("8_05apr")]
-position = Vector2(1440, -1696)
-rotation = 3.1415927
-
-[node name="Spike7" parent="Spike2" unique_id=75097815 instance=ExtResource("8_05apr")]
-position = Vector2(1312, -856)
-
-[node name="Spike8" parent="Spike2" unique_id=386247264 instance=ExtResource("8_05apr")]
-position = Vector2(1312, -1064)
-
-[node name="Spike10" parent="Spike2" unique_id=1266089077 instance=ExtResource("8_05apr")]
-position = Vector2(1312, -1256)
-
-[node name="Spike13" parent="Spike2" unique_id=1969074532 instance=ExtResource("8_05apr")]
 position = Vector2(1304, -1584)
 
 [node name="BigSpike" parent="." unique_id=1967584181 instance=ExtResource("9_ulxbk")]
