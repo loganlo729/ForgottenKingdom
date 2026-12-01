@@ -2,13 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_3did2"]
 [ext_resource type="Script" uid="uid://c2kgb28wbkqq1" path="res://Areas/caves.gd" id="1_n2ijp"]
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="1_orut4"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="1_orut4"]
 [ext_resource type="Texture2D" uid="uid://bqmkurpx03dih" path="res://Assets/images/Spritesheet_tileset.png" id="3_76oe4"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="5_n2ijp"]
 [ext_resource type="Script" uid="uid://cyinjawt5h52h" path="res://Scripts/to_deep_cave.gd" id="6_1sdc7"]
 [ext_resource type="Texture2D" uid="uid://1ftkv0pb1mpt" path="res://Assets/Cave Free/Demo/Tiles.png" id="6_trsk6"]
 [ext_resource type="Script" uid="uid://b1ed8br8d5nfn" path="res://Scripts/VolcanoEnter.gd" id="7_3did2"]
-[ext_resource type="PackedScene" uid="uid://b2cls4cd6d2r8" path="res://Enemy/bomb_bird.tscn" id="7_n2ijp"]
 [ext_resource type="PackedScene" uid="uid://6a3vbrpyab6h" path="res://Enemy/boar.tscn" id="8_hcvdq"]
 [ext_resource type="PackedScene" uid="uid://bml3uqy6lo5ew" path="res://Player/UpgradePickup.tscn" id="10_hcvdq"]
 [ext_resource type="Texture2D" uid="uid://67xbmewqx20r" path="res://Assets/Torch/Torch_Sheet.png" id="11_qptgo"]
@@ -18,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://22p3pkmqgbpi" path="res://big_spike.tscn" id="16_4jnni"]
 [ext_resource type="PackedScene" uid="uid://bqjge0kfc0k6g" path="res://spike.tscn" id="17_xabbm"]
 [ext_resource type="Texture2D" uid="uid://c2q3w5w7xbl55" path="res://Assets/Area1/Demo/Water.png" id="18_dr75u"]
+[ext_resource type="PackedScene" uid="uid://b372k0c1bqp4t" path="res://Enemy/bat.tscn" id="19_4jnni"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vn2wx"]
 texture = ExtResource("3_76oe4")
@@ -11766,21 +11766,6 @@ spawn_name = "FromCave2"
 position = Vector2(28, 2923)
 shape = SubResource("RectangleShape2D_dqw1c")
 
-[node name="BombBird" parent="." unique_id=1334491827 instance=ExtResource("7_n2ijp")]
-position = Vector2(927, 153)
-
-[node name="BombBird2" parent="." unique_id=1588368256 instance=ExtResource("7_n2ijp")]
-position = Vector2(999, 1104)
-
-[node name="BombBird3" parent="." unique_id=936747814 instance=ExtResource("7_n2ijp")]
-position = Vector2(1360, 1101)
-
-[node name="BombBird4" parent="." unique_id=1406365759 instance=ExtResource("7_n2ijp")]
-position = Vector2(1884, 1800)
-
-[node name="BombBird5" parent="." unique_id=1954639315 instance=ExtResource("7_n2ijp")]
-position = Vector2(850, 3156)
-
 [node name="Boar" parent="." unique_id=1556071156 instance=ExtResource("8_hcvdq")]
 position = Vector2(1885, 1619)
 
@@ -11798,10 +11783,10 @@ position = Vector2(288, 165)
 upgrade_type = 4
 custom_text = "Torchy"
 
-[node name="AnimatedSprite2D" parent="UpgradePickup" index="0" unique_id=528830308]
+[node name="AnimatedSprite2D" parent="UpgradePickup" index="1" unique_id=528830308]
 sprite_frames = SubResource("SpriteFrames_dr75u")
 
-[node name="Label" parent="UpgradePickup" index="2" unique_id=879450752]
+[node name="Label" parent="UpgradePickup" index="3" unique_id=879450752]
 text = "Torchy"
 
 [node name="PointLight2D" type="PointLight2D" parent="UpgradePickup" unique_id=663839522]
@@ -11909,5 +11894,20 @@ texture = ExtResource("18_dr75u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WaterArea3" unique_id=1015376957]
 shape = SubResource("RectangleShape2D_bl8mu")
+
+[node name="Bat" parent="." unique_id=656914240 instance=ExtResource("19_4jnni")]
+position = Vector2(998, 1101)
+
+[node name="Bat2" parent="." unique_id=1521735997 instance=ExtResource("19_4jnni")]
+position = Vector2(1361, 1101)
+
+[node name="Bat3" parent="." unique_id=1645679566 instance=ExtResource("19_4jnni")]
+position = Vector2(1910, 1763)
+
+[node name="Bat4" parent="." unique_id=1341171210 instance=ExtResource("19_4jnni")]
+position = Vector2(814, 3150)
+
+[node name="Bat5" parent="." unique_id=1464999604 instance=ExtResource("19_4jnni")]
+position = Vector2(904, 145)
 
 [editable path="UpgradePickup"]
