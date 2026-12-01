@@ -52,6 +52,9 @@ enum AttackType {
 	get_node_or_null("HealthBar") as ProgressBar
 )
 
+# LEVEL CHANGE
+@export_file("*.tscn") var ending_level: String
+
 # VARIABLES
 var health: int
 var player: Player = null
@@ -613,6 +616,7 @@ func die() -> void:
 		sprite.sprite_frames.set_animation_loop("death", false)
 		sprite.play("death")
 		await sprite.animation_finished
+		SceneTransition.change_scene(ending_level)
 	else:
 		sprite.modulate = Color(0.4, 0.4, 0.4, 0.7)
 		await get_tree().create_timer(0.5).timeout

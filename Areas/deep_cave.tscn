@@ -1,30 +1,15 @@
 [gd_scene format=3 uid="uid://dba77qlg8xqsk"]
 
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="1_npmc0"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="1_npmc0"]
+[ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_v5onx"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="2_0yvv7"]
-[ext_resource type="Texture2D" uid="uid://dfiqvcf1jvf2l" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/1.png" id="2_6q8bp"]
 [ext_resource type="Texture2D" uid="uid://1ftkv0pb1mpt" path="res://Assets/Cave Free/Demo/Tiles.png" id="3_6icyo"]
-[ext_resource type="Texture2D" uid="uid://b6bb03uk3r730" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/1.png" id="3_i528j"]
 [ext_resource type="PackedScene" uid="uid://c0ho8tm7m7cn0" path="res://Areas/big_door.tscn" id="3_o2jt4"]
-[ext_resource type="Texture2D" uid="uid://ss4xr81a0pmb" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/2.png" id="4_3b0wl"]
-[ext_resource type="Texture2D" uid="uid://dte0h1d7ock0u" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/3.png" id="5_03l87"]
 [ext_resource type="PackedScene" uid="uid://boneiqgg7t64x" path="res://chest/torch.tscn" id="5_ba3p2"]
 [ext_resource type="PackedScene" uid="uid://bnwusnj0jd8i8" path="res://chest/boss_chest.tscn" id="5_o2jt4"]
-[ext_resource type="Texture2D" uid="uid://sckpo5f2kyxh" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/4.png" id="6_us8a7"]
 [ext_resource type="Script" uid="uid://ch0ffbprcugio" path="res://Areas/to_caves.gd" id="7_3m33n"]
-[ext_resource type="Texture2D" uid="uid://6t63w1bex5o2" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/5.png" id="7_4rguf"]
 [ext_resource type="PackedScene" uid="uid://bqjge0kfc0k6g" path="res://spike.tscn" id="8_05apr"]
-[ext_resource type="Texture2D" uid="uid://r4o31pqr0hut" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/6.png" id="8_rl6mk"]
 [ext_resource type="PackedScene" uid="uid://22p3pkmqgbpi" path="res://big_spike.tscn" id="9_ulxbk"]
-[ext_resource type="Texture2D" uid="uid://ufidogbmnxsp" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/7.png" id="9_xuufo"]
-[ext_resource type="Texture2D" uid="uid://d1sen4gfypik5" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Ore_Rock_Nodes/128x128/8.png" id="10_v3mji"]
-[ext_resource type="Texture2D" uid="uid://ces5mdvl3nlg8" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/2.png" id="11_duyx7"]
-[ext_resource type="Texture2D" uid="uid://wgpamtisfkwo" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/3.png" id="12_twmk1"]
-[ext_resource type="Texture2D" uid="uid://dtjhxhycfo8iq" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/4.png" id="14_o2bux"]
-[ext_resource type="Texture2D" uid="uid://dkg0dy3jtiuau" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/5.png" id="15_0x6q6"]
-[ext_resource type="Texture2D" uid="uid://v7x6n1ctv41d" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/6.png" id="16_8if70"]
-[ext_resource type="Texture2D" uid="uid://ynk7dcbereqp" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/7.png" id="17_48gw4"]
-[ext_resource type="Texture2D" uid="uid://wxb6s1t6sjbd" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/8.png" id="18_0e03p"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o2jt4"]
 texture = ExtResource("2_0yvv7")
@@ -1573,7 +1558,6 @@ texture = ExtResource("2_0yvv7")
 61:31/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d667d"]
-texture = ExtResource("2_6q8bp")
 4:0/0 = 0
 2:1/0 = 0
 3:1/0 = 0
@@ -1618,7 +1602,6 @@ texture = ExtResource("2_6q8bp")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ntb4p"]
-texture = ExtResource("3_i528j")
 2:1/0 = 0
 3:1/0 = 0
 4:1/0 = 0
@@ -1668,7 +1651,6 @@ texture = ExtResource("3_i528j")
 1:1/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ki2y0"]
-texture = ExtResource("4_3b0wl")
 2:1/0 = 0
 3:1/0 = 0
 4:1/0 = 0
@@ -1716,7 +1698,6 @@ texture = ExtResource("4_3b0wl")
 5:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k00ia"]
-texture = ExtResource("5_03l87")
 4:0/0 = 0
 5:0/0 = 0
 2:1/0 = 0
@@ -1768,7 +1749,6 @@ texture = ExtResource("5_03l87")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_igssc"]
-texture = ExtResource("6_us8a7")
 3:0/0 = 0
 4:0/0 = 0
 2:1/0 = 0
@@ -1820,7 +1800,6 @@ texture = ExtResource("6_us8a7")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ahd8u"]
-texture = ExtResource("7_4rguf")
 3:0/0 = 0
 4:0/0 = 0
 5:0/0 = 0
@@ -1872,7 +1851,6 @@ texture = ExtResource("7_4rguf")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ilwwu"]
-texture = ExtResource("8_rl6mk")
 3:0/0 = 0
 4:0/0 = 0
 5:0/0 = 0
@@ -1923,7 +1901,6 @@ texture = ExtResource("8_rl6mk")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g2nfs"]
-texture = ExtResource("9_xuufo")
 2:1/0 = 0
 3:1/0 = 0
 4:1/0 = 0
@@ -1971,7 +1948,6 @@ texture = ExtResource("9_xuufo")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pkne0"]
-texture = ExtResource("10_v3mji")
 1:0/0 = 0
 2:0/0 = 0
 3:0/0 = 0
@@ -2025,7 +2001,6 @@ texture = ExtResource("10_v3mji")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jompo"]
-texture = ExtResource("11_duyx7")
 3:0/0 = 0
 4:0/0 = 0
 3:1/0 = 0
@@ -2069,7 +2044,6 @@ texture = ExtResource("11_duyx7")
 6:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qmo3a"]
-texture = ExtResource("12_twmk1")
 4:0/0 = 0
 3:1/0 = 0
 4:1/0 = 0
@@ -2208,7 +2182,6 @@ texture = ExtResource("3_6icyo")
 11:5/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j2hji"]
-texture = ExtResource("14_o2bux")
 4:0/0 = 0
 5:0/0 = 0
 3:1/0 = 0
@@ -2250,7 +2223,6 @@ texture = ExtResource("14_o2bux")
 5:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dixi8"]
-texture = ExtResource("15_0x6q6")
 3:0/0 = 0
 4:0/0 = 0
 3:1/0 = 0
@@ -2298,7 +2270,6 @@ texture = ExtResource("15_0x6q6")
 5:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oqqor"]
-texture = ExtResource("16_8if70")
 3:0/0 = 0
 4:0/0 = 0
 3:1/0 = 0
@@ -2344,7 +2315,6 @@ texture = ExtResource("16_8if70")
 5:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3f38c"]
-texture = ExtResource("17_48gw4")
 3:0/0 = 0
 4:0/0 = 0
 3:1/0 = 0
@@ -2386,7 +2356,6 @@ texture = ExtResource("17_48gw4")
 5:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ehmud"]
-texture = ExtResource("18_0e03p")
 4:0/0 = 0
 3:1/0 = 0
 4:1/0 = 0
@@ -2452,6 +2421,8 @@ size = Vector2(61, 64)
 
 [node name="DeepCave" type="Node2D" unique_id=1809823633]
 
+[node name="UiLayer" parent="." unique_id=886883731 instance=ExtResource("1_v5onx")]
+
 [node name="background" type="TileMap" parent="." unique_id=1260519449]
 tile_set = SubResource("TileSet_dqw1c")
 format = 2
@@ -2471,7 +2442,6 @@ position = Vector2(384, 560)
 
 [node name="BigDoor" parent="." unique_id=1285890968 instance=ExtResource("3_o2jt4")]
 position = Vector2(88, 392)
-next_scene = "uid://u6sg5krlmcie"
 
 [node name="TileMap" type="TileMap" parent="." unique_id=721291934]
 tile_set = SubResource("TileSet_dqw1c")
