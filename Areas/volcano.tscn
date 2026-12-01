@@ -15259,3 +15259,11 @@ respawn_point = NodePath("../FromCave")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="outofbound" unique_id=1922555068]
 position = Vector2(7928, -928)
 shape = SubResource("RectangleShape2D_onvqa")
+
+[node name="outofbound2" type="Area2D" parent="." unique_id=1983073779 node_paths=PackedStringArray("respawn_point")]
+script = ExtResource("10_3tvsx")
+respawn_point = NodePath("../FromCave")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="outofbound2" unique_id=396046805]
+position = Vector2(-439, -394)
+shape = SubResource("RectangleShape2D_onvqa")
