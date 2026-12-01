@@ -590,6 +590,7 @@ func update_sprite_bob(delta: float) -> void:
 # --------------------------------
 
 func die() -> void:
+	player.beat_boss = true
 	if is_dead:
 		return
 

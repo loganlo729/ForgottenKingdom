@@ -51,6 +51,9 @@ const PARRY_FEEDBACK_DURATION = 0.25
 # KEYS
 var hasKeys = [false, false]
 
+# FLAGS
+var beat_boss = false
+
 # NODES
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var bullet_sprite: AnimatedSprite2D = $AnimatedSprite2D/Bullet
@@ -728,3 +731,10 @@ func add_key(keyNum: int) -> void:
 func remove_key(keyNum: int) -> void:
 	if keyNum >= 0 and keyNum < hasKeys.size():
 		hasKeys[keyNum] = false
+
+# --------------------------------
+# KEYS
+# --------------------------------
+
+func beatBoss() -> bool:
+	return beat_boss

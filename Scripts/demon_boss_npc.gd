@@ -6,8 +6,13 @@ extends Node2D
 @onready var teleport_box: Area2D = $TeleportBox
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
+var player: Player = null
 
 func _ready() -> void:
+	player = get_tree().get_first_node_in_group("Player") as Player
+	if player.beatBoss():
+		
+		queue_free()
 	teleport_box.body_entered.connect(
 		_on_teleport_box_body_entered
 	)
