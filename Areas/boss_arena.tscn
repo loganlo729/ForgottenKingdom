@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_b3pw4"]
 [ext_resource type="Script" uid="uid://dqq136f1bfmtd" path="res://Areas/boss_ground.gd" id="1_i1f5r"]
+[ext_resource type="PackedScene" uid="uid://22p3pkmqgbpi" path="res://big_spike.tscn" id="1_qa152"]
 [ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="2_b3pw4"]
 [ext_resource type="PackedScene" uid="uid://c1leagcb8eql6" path="res://Enemy/demon_boss_v2.tscn" id="3_qa152"]
 [ext_resource type="Texture2D" uid="uid://bwsgmv138y6hv" path="res://Assets/hell/hell_background.png" id="4_b3pw4"]
@@ -11,15 +12,31 @@
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bl8mu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bl8mu"]
-size = Vector2(845.75, 58.5)
+size = Vector2(1152, 58.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_br2c3"]
-size = Vector2(44, 411)
+size = Vector2(80, 411)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gpweu"]
 size = Vector2(46.5, 397)
 
 [node name="BossArena" type="Node2D" unique_id=1038139850]
+
+[node name="BigSpike" parent="." unique_id=1967584181 instance=ExtResource("1_qa152")]
+position = Vector2(-287, -159.425)
+rotation = 1.5707964
+
+[node name="BigSpike2" parent="." unique_id=1546160456 instance=ExtResource("1_qa152")]
+position = Vector2(-287, -329)
+rotation = 1.5707964
+
+[node name="BigSpike3" parent="." unique_id=240159222 instance=ExtResource("1_qa152")]
+position = Vector2(825.11, -178.539)
+rotation = -1.5708648
+
+[node name="BigSpike4" parent="." unique_id=782250428 instance=ExtResource("1_qa152")]
+position = Vector2(825.11, -9.264)
+rotation = -1.5708648
 
 [node name="UiLayer" parent="." unique_id=886883731 instance=ExtResource("1_b3pw4")]
 visible = false
@@ -31,7 +48,7 @@ physics_material_override = SubResource("PhysicsMaterial_bl8mu")
 script = ExtResource("1_i1f5r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossGround" unique_id=1406932981]
-position = Vector2(422.125, 30)
+position = Vector2(269, 30)
 shape = SubResource("RectangleShape2D_bl8mu")
 
 [node name="Player" parent="." unique_id=1904947197 instance=ExtResource("2_b3pw4")]
@@ -40,15 +57,15 @@ collision_mask = 15
 
 [node name="HellBackground" type="Sprite2D" parent="Player" unique_id=1672064133]
 z_index = -1
-position = Vector2(374, -151)
+position = Vector2(328, -101)
 texture = ExtResource("4_b3pw4")
 
 [node name="DemonBossV2" parent="." unique_id=606269949 instance=ExtResource("3_qa152")]
 position = Vector2(482, -62)
 
 [node name="HellFloor" type="Sprite2D" parent="." unique_id=1852265378]
-position = Vector2(421.62503, 29)
-scale = Vector2(1.0639168, 0.7837838)
+position = Vector2(272, 29)
+scale = Vector2(1.440806, 0.7837838)
 texture = ExtResource("5_7t6k5")
 
 [node name="Area2D" type="StaticBody2D" parent="." unique_id=2074653926]
@@ -56,23 +73,23 @@ collision_layer = 15
 collision_mask = 15
 
 [node name="HellWall" type="Sprite2D" parent="Area2D" unique_id=58006891]
-position = Vector2(-138, -133)
+position = Vector2(-432, -134)
 texture = ExtResource("7_qa152")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=762881039]
-position = Vector2(-15, -200)
+position = Vector2(-345, -203)
 shape = SubResource("RectangleShape2D_br2c3")
 
 [node name="Area2D2" type="StaticBody2D" parent="." unique_id=453698875]
 collision_layer = 15
 collision_mask = 15
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=821354341]
-position = Vector2(860, -194)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=2114120808]
+position = Vector2(865, -197)
 shape = SubResource("RectangleShape2D_gpweu")
 
 [node name="HellWall2" type="Sprite2D" parent="Area2D2" unique_id=981856452]
-position = Vector2(988, -132)
+position = Vector2(976.36, -168)
 texture = ExtResource("7_qa152")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=265297991]
