@@ -51,25 +51,25 @@ position = Vector2(421.62503, 29)
 scale = Vector2(1.0639168, 0.7837838)
 texture = ExtResource("5_7t6k5")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=390628874]
+[node name="Area2D" type="StaticBody2D" parent="." unique_id=2074653926]
 collision_layer = 15
 collision_mask = 15
+
+[node name="HellWall" type="Sprite2D" parent="Area2D" unique_id=58006891]
+position = Vector2(-138, -133)
+texture = ExtResource("7_qa152")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=762881039]
 position = Vector2(-15, -200)
 shape = SubResource("RectangleShape2D_br2c3")
 
-[node name="Area2D2" type="Area2D" parent="." unique_id=1276922444]
+[node name="Area2D2" type="StaticBody2D" parent="." unique_id=453698875]
 collision_layer = 15
 collision_mask = 15
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=821354341]
 position = Vector2(860, -194)
 shape = SubResource("RectangleShape2D_gpweu")
-
-[node name="HellWall" type="Sprite2D" parent="Area2D2" unique_id=58006891]
-position = Vector2(-138, -133)
-texture = ExtResource("7_qa152")
 
 [node name="HellWall2" type="Sprite2D" parent="Area2D2" unique_id=981856452]
 position = Vector2(988, -132)
