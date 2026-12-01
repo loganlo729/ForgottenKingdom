@@ -13,13 +13,10 @@
 [ext_resource type="Texture2D" uid="uid://brympte2pfrjt" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Colour_Variants/128x128/3.png" id="6_fhkmf"]
 [ext_resource type="Texture2D" uid="uid://1ftkv0pb1mpt" path="res://Assets/Cave Free/Demo/Tiles.png" id="6_trsk6"]
 [ext_resource type="Script" uid="uid://b1ed8br8d5nfn" path="res://Scripts/VolcanoEnter.gd" id="7_3did2"]
-<<<<<<< HEAD
-=======
 [ext_resource type="Texture2D" uid="uid://b33qtuejvi4an" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Colour_Variants/128x128/4.png" id="7_7ktsu"]
 [ext_resource type="Texture2D" uid="uid://dtjhxhycfo8iq" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/4.png" id="7_jjd1l"]
 [ext_resource type="PackedScene" uid="uid://b2cls4cd6d2r8" path="res://Enemy/bomb_bird.tscn" id="7_n2ijp"]
 [ext_resource type="Texture2D" uid="uid://dkg0dy3jtiuau" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/5.png" id="8_f27wq"]
->>>>>>> 948842af77d3b81bd90db8744e70cbfa95c0e494
 [ext_resource type="PackedScene" uid="uid://6a3vbrpyab6h" path="res://Enemy/boar.tscn" id="8_hcvdq"]
 [ext_resource type="Texture2D" uid="uid://dotpd7jmewo7l" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Colour_Variants/128x128/5.png" id="8_imwdn"]
 [ext_resource type="Texture2D" uid="uid://v7x6n1ctv41d" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/6.png" id="9_2jsi4"]
@@ -42,9 +39,7 @@
 [ext_resource type="PackedScene" uid="uid://bqjge0kfc0k6g" path="res://spike.tscn" id="17_xabbm"]
 [ext_resource type="Texture2D" uid="uid://2sl16lx862t1" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Raw_Mineral_Piles/128x128/6.png" id="18_7viog"]
 [ext_resource type="Texture2D" uid="uid://c2q3w5w7xbl55" path="res://Assets/Area1/Demo/Water.png" id="18_dr75u"]
-<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://b372k0c1bqp4t" path="res://Enemy/bat.tscn" id="19_4jnni"]
-=======
 [ext_resource type="Texture2D" uid="uid://bplrdr2xg2fdy" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Raw_Mineral_Piles/128x128/7.png" id="19_6tyx4"]
 [ext_resource type="Texture2D" uid="uid://d204itr8rg5p6" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Ore/Raw_Mineral_Piles/128x128/8.png" id="20_jhe88"]
 [ext_resource type="Texture2D" uid="uid://3soaxtkjir2n" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Processed/Ingots_And_Materials/128x128/7.png" id="21_utmli"]
@@ -98,7 +93,6 @@ texture = ExtResource("4_rfhru")
 4:7/0 = 0
 5:7/0 = 0
 6:7/0 = 0
->>>>>>> 948842af77d3b81bd90db8744e70cbfa95c0e494
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vn2wx"]
 texture = ExtResource("3_76oe4")
