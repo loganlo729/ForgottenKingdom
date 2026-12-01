@@ -98,6 +98,17 @@ var guard_cooldown_left = 0.0
 var parry_window_left: float = 0.0
 var parry_feedback_left: float = 0.0
 
+# --------------------------------
+# FULLSCREEN
+# --------------------------------
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("fullscreen"):
+		if DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		else:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+
 
 # --------------------------------
 # INITIALIZATION
@@ -241,9 +252,10 @@ func try_ranged_hit(body: Node2D) -> void:
 func _physics_process(delta: float) -> void:
 	# Toggle flashlight and torch sprite together.
 	if Input.is_action_just_pressed("flashlight"):
-		flashlight_on = not flashlight_on
-		flashlight_light.enabled = flashlight_on
-		torch_sprite.visible = flashlight_on
+		if Upgrades.has_torchy:
+			flashlight_on = not flashlight_on
+			flashlight_light.enabled = flashlight_on
+			torch_sprite.visible = flashlight_on
 
 	var on_floor = is_on_floor()
 	var on_wall = is_on_wall()

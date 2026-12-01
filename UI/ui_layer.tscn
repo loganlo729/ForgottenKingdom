@@ -12,10 +12,10 @@ script = ExtResource("1_e00e5")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1695758512]
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1788129501]
-offset_left = 923.0
-offset_top = 517.0
-offset_right = 1139.0
-offset_bottom = 658.0
+offset_left = 833.0
+offset_top = 468.0
+offset_right = 1141.0
+offset_bottom = 657.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7254902)
 theme_override_constants/shadow_offset_y = 2
 theme_override_constants/shadow_outline_size = 7
@@ -23,7 +23,9 @@ theme_override_fonts/font = ExtResource("5_cftff")
 text = "D - Move right
 A - Move left
 Space - Jump
-Left Mouse - Attack
+Left Mouse - Melee Attack
+Right Mouse - Ranged Attack
+Shift - Run
 S - Parry
 "
 horizontal_alignment = 2
