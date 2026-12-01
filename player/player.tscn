@@ -12,6 +12,9 @@
 [ext_resource type="Texture2D" uid="uid://baceodbxdd5kt" path="res://Assets/bullet/bullet.png" id="10_x3vf3"]
 [ext_resource type="Texture2D" uid="uid://5e2q73nmnm4p" path="res://Assets/bullet/nothing.png" id="11_apopc"]
 [ext_resource type="Texture2D" uid="uid://67xbmewqx20r" path="res://Assets/Torch/Torch_Sheet.png" id="12_5wa8t"]
+[ext_resource type="Script" uid="uid://cx73qmijl8ipk" path="res://Player/camera.gd" id="12_p7tob"]
+[ext_resource type="AudioStream" uid="uid://dwardx54l0kc1" path="res://Sounds/sound_sword.mp3" id="14_dm7nj"]
+[ext_resource type="AudioStream" uid="uid://del67uoi6dmns" path="res://Sounds/sound_damage.mp3" id="15_3mea3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gv3fu"]
 atlas = ExtResource("2_6ysni")
@@ -597,6 +600,7 @@ shape = SubResource("CapsuleShape2D_bl8mu")
 offset = Vector2(3, 3)
 zoom = Vector2(2, 2)
 position_smoothing_enabled = true
+script = ExtResource("12_p7tob")
 
 [node name="BaseAttackBox" type="Area2D" parent="." unique_id=1032431255]
 collision_mask = 3
@@ -631,3 +635,9 @@ rotation = 0.15707964
 scale = Vector2(0.71875, 0.71875)
 skew = 0.0715585
 sprite_frames = SubResource("SpriteFrames_gpweu")
+
+[node name="SwordSound" type="AudioStreamPlayer2D" parent="." unique_id=1453078687]
+stream = ExtResource("14_dm7nj")
+
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=207510717]
+stream = ExtResource("15_3mea3")

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://b42ulx5swe3lp" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Mob/Boar/Idle/Idle-Sheet.png" id="2_oheof"]
 [ext_resource type="Texture2D" uid="uid://c6i5rxomec6ag" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Mob/Boar/Walk/Walk-Base-Sheet.png" id="3_nu06q"]
 [ext_resource type="Texture2D" uid="uid://d3asmfcmjc3gn" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Mob/Boar/Hit-Vanish/Hit-Sheet.png" id="4_pgaqa"]
+[ext_resource type="AudioStream" uid="uid://dgd6cwndca1dh" path="res://Sounds/sound_boar.mp3" id="6_nu06q"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_oheof"]
 atlas = ExtResource("1_45p8d")
@@ -233,3 +234,6 @@ shape = SubResource("RectangleShape2D_bl8mu")
 
 [node name="GroundRay" type="RayCast2D" parent="." unique_id=647425481]
 position = Vector2(-31.557, 0)
+
+[node name="ChargeSound" type="AudioStreamPlayer2D" parent="." unique_id=373034290]
+stream = ExtResource("6_nu06q")

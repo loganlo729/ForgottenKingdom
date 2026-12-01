@@ -27,6 +27,9 @@ const DEATH_DELAY = 0.4
 @onready var hurt_box: Area2D = $HurtBox
 @onready var body_collision: CollisionShape2D = $CollisionShape2D
 
+# Sounds
+@onready var charge_sound: AudioStreamPlayer2D = $ChargeSound
+
 var current_state: State = State.IDLE
 var facing_direction: int = -1
 var wander_direction: int = -1
@@ -75,6 +78,8 @@ func _physics_process(delta: float) -> void:
 		State.WINDUP:
 			velocity.x = 0
 			sprite.play("windup")
+			charge_sound.pitch_scale = randf_range(0.9, 1.1)
+			charge_sound.play()
 
 		State.CHARGE:
 			velocity.x = facing_direction * CHARGE_SPEED

@@ -59,6 +59,10 @@ var hasKeys = [false, false]
 @onready var flashlight_light: PointLight2D = $PointLight2D
 @onready var torch_sprite: CanvasItem = $TorchSprite
 
+# SOUNDS
+@onready var sword_sound: AudioStreamPlayer2D = $SwordSound
+@onready var damage_sound: AudioStreamPlayer2D = $DamageSound
+
 # FLASHLIGHT
 var flashlight_on: bool = false
 
@@ -456,6 +460,8 @@ func _physics_process(delta: float) -> void:
 		if can_attack:
 			is_attacking = true
 			attack_time_left = ATTACK_DURATION
+			sword_sound.pitch_scale = randf_range(0.9, 1.1)
+			sword_sound.play()
 
 			velocity.x = 0.0
 
@@ -670,6 +676,8 @@ func take_damage(
 			return
 
 	# Apply damage.
+	damage_sound.pitch_scale = randf_range(0.9, 1.1)
+	damage_sound.play()
 	player_health -= amount
 	is_hit = true
 	health_changed.emit(player_health, max_health)

@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_3did2"]
 [ext_resource type="Script" uid="uid://c2kgb28wbkqq1" path="res://Areas/caves.gd" id="1_n2ijp"]
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="1_orut4"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="1_orut4"]
 [ext_resource type="Texture2D" uid="uid://bqmkurpx03dih" path="res://Assets/images/Spritesheet_tileset.png" id="3_76oe4"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="5_n2ijp"]
 [ext_resource type="Script" uid="uid://cyinjawt5h52h" path="res://Scripts/to_deep_cave.gd" id="6_1sdc7"]
@@ -14,9 +14,10 @@
 [ext_resource type="Texture2D" uid="uid://67xbmewqx20r" path="res://Assets/Torch/Torch_Sheet.png" id="11_qptgo"]
 [ext_resource type="PackedScene" uid="uid://dnrxnhkiur44o" path="res://Enemy/boar_boss.tscn" id="12_gkmc7"]
 [ext_resource type="Script" uid="uid://bs6s7n7eur7vj" path="res://Scripts/outofbound.gd" id="13_g0gf4"]
-[ext_resource type="PackedScene" uid="uid://desa1bw604g6f" path="res://water.tscn" id="15_dr75u"]
+[ext_resource type="Script" uid="uid://bkvciokxkfjxy" path="res://Scripts/water.gd" id="15_4jnni"]
 [ext_resource type="PackedScene" uid="uid://22p3pkmqgbpi" path="res://big_spike.tscn" id="16_4jnni"]
 [ext_resource type="PackedScene" uid="uid://bqjge0kfc0k6g" path="res://spike.tscn" id="17_xabbm"]
+[ext_resource type="Texture2D" uid="uid://c2q3w5w7xbl55" path="res://Assets/Area1/Demo/Water.png" id="18_dr75u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vn2wx"]
 texture = ExtResource("3_76oe4")
@@ -11702,6 +11703,9 @@ colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0.015021459, 0.015021459, 0.01
 gradient = SubResource("Gradient_g0gf4")
 fill_to = Vector2(1, 0.021367522)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bl8mu"]
+size = Vector2(230.25, 31.25)
+
 [node name="Caves" type="Node2D" unique_id=1964911496]
 script = ExtResource("1_n2ijp")
 
@@ -11714,10 +11718,10 @@ layer = -1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -1056.0
-offset_top = -1000.0
-offset_right = 2890.0
-offset_bottom = 2706.0
+offset_left = -1088.0
+offset_top = -1011.0
+offset_right = 2858.0
+offset_bottom = 2695.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
@@ -11844,47 +11848,12 @@ scale = Vector2(22.25, 9.625002)
 color = Color(1, 0.41568628, 0.101960786, 1)
 texture = SubResource("GradientTexture2D_g5j81")
 
-[node name="Water" parent="." unique_id=1524299667 instance=ExtResource("15_dr75u")]
-position = Vector2(1744, 1224)
-
-[node name="Water2" parent="Water" unique_id=1690506518 instance=ExtResource("15_dr75u")]
-position = Vector2(32, 0)
-
-[node name="Water3" parent="Water" unique_id=668077484 instance=ExtResource("15_dr75u")]
-position = Vector2(64, 0)
-
-[node name="Water4" parent="Water" unique_id=397116742 instance=ExtResource("15_dr75u")]
-position = Vector2(96, 0)
-
-[node name="Water5" parent="Water" unique_id=1535365512 instance=ExtResource("15_dr75u")]
-position = Vector2(128, 0)
-
-[node name="Water6" parent="Water" unique_id=1692791529 instance=ExtResource("15_dr75u")]
-position = Vector2(160, 0)
-
-[node name="Water7" parent="Water" unique_id=1460755826 instance=ExtResource("15_dr75u")]
-position = Vector2(176, 0)
+[node name="Area2D2" type="Area2D" parent="." unique_id=2043424356]
+position = Vector2(1776.0001, 1224)
+script = ExtResource("15_4jnni")
 
 [node name="BigSpike" parent="." unique_id=1967584181 instance=ExtResource("16_4jnni")]
 position = Vector2(1192, 1416)
-
-[node name="Water2" parent="." unique_id=640871019 instance=ExtResource("15_dr75u")]
-position = Vector2(328, 2128)
-
-[node name="Water3" parent="Water2" unique_id=610771906 instance=ExtResource("15_dr75u")]
-position = Vector2(32, 0)
-
-[node name="Water4" parent="Water2" unique_id=822107570 instance=ExtResource("15_dr75u")]
-position = Vector2(64, 0)
-
-[node name="Water5" parent="Water2" unique_id=96363983 instance=ExtResource("15_dr75u")]
-position = Vector2(96, 0)
-
-[node name="Water7" parent="Water2" unique_id=111588544 instance=ExtResource("15_dr75u")]
-position = Vector2(136, 0)
-
-[node name="Water6" parent="Water2" unique_id=538555216 instance=ExtResource("15_dr75u")]
-position = Vector2(128, 0)
 
 [node name="Spike" parent="." unique_id=1968868562 instance=ExtResource("17_xabbm")]
 position = Vector2(1792.0001, 1560)
@@ -11901,5 +11870,44 @@ rotation = -1.5707964
 [node name="Spike4" parent="." unique_id=319273791 instance=ExtResource("17_xabbm")]
 position = Vector2(1448, 2824)
 rotation = -1.5707964
+
+[node name="WaterArea" type="Area2D" parent="." unique_id=843641158]
+position = Vector2(1834, 1219)
+script = ExtResource("15_4jnni")
+
+[node name="Sprite2D" type="Sprite2D" parent="WaterArea" unique_id=887658937]
+z_index = 4
+scale = Vector2(0.78909224, 0.93749976)
+texture = ExtResource("18_dr75u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterArea" unique_id=807331775]
+shape = SubResource("RectangleShape2D_bl8mu")
+
+[node name="WaterArea2" type="Area2D" parent="." unique_id=827837257]
+position = Vector2(376, 2126)
+script = ExtResource("15_4jnni")
+
+[node name="Sprite2D" type="Sprite2D" parent="WaterArea2" unique_id=1542685374]
+z_index = 4
+position = Vector2(-9.117185, 0)
+scale = Vector2(0.8584244, 0.93749976)
+texture = ExtResource("18_dr75u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterArea2" unique_id=400301173]
+position = Vector2(-9.875, 0)
+shape = SubResource("RectangleShape2D_bl8mu")
+
+[node name="WaterArea3" type="Area2D" parent="." unique_id=1469624857]
+position = Vector2(136, 2126)
+script = ExtResource("15_4jnni")
+
+[node name="Sprite2D" type="Sprite2D" parent="WaterArea3" unique_id=778621060]
+z_index = 4
+position = Vector2(7.117182, 0)
+scale = Vector2(0.8432153, 0.93749976)
+texture = ExtResource("18_dr75u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterArea3" unique_id=1015376957]
+shape = SubResource("RectangleShape2D_bl8mu")
 
 [editable path="UpgradePickup"]

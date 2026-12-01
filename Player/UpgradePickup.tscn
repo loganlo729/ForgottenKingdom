@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c6by7sjmdgxfi" path="res://Player/upgrade_pickup.gd" id="1_5e1uk"]
 [ext_resource type="Texture2D" uid="uid://b0hrqvhisnq1f" path="res://Assets/Cave Free/Demo/Coin.png" id="1_y6qlu"]
+[ext_resource type="AudioStream" uid="uid://bbb0swdlyt6vj" path="res://Sounds/sound_jingle.mp3" id="2_mwvov"]
 [ext_resource type="FontFile" uid="uid://bhth8caglrb0a" path="res://UI/Isometra-Regular.ttf" id="3_skdm0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5e1uk"]
@@ -45,6 +46,9 @@ size = Vector2(49, 49)
 
 [node name="UpgradePickup" type="Area2D" unique_id=702739754]
 script = ExtResource("1_5e1uk")
+
+[node name="UnlockSound" type="AudioStreamPlayer2D" parent="." unique_id=888796473]
+stream = ExtResource("2_mwvov")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=528830308]
 sprite_frames = SubResource("SpriteFrames_fhlp7")

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Forgotten Kingdom"
-run/main_scene="uid://xlng3v4osv31"
+run/main_scene="uid://ccq10vkh2i2gs"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -24,6 +24,7 @@ Upgrades="*uid://k888vu4lioj"
 
 [display]
 
+window/size/resizable=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

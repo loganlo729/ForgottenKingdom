@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://ccq10vkh2i2gs"]
+
+[ext_resource type="Texture2D" uid="uid://bpeg5wwbmrk6g" path="res://Assets/title animation/title-001.jpg" id="1_5olrl"]
+[ext_resource type="Script" uid="uid://dlypb6fk2j110" path="res://UI/title_screen.gd" id="1_xc4vh"]
+[ext_resource type="Texture2D" uid="uid://cpwm1uf20od71" path="res://Assets/title animation/title-002.jpg" id="2_xc4vh"]
+[ext_resource type="Texture2D" uid="uid://dub5cgoq2bo03" path="res://Assets/title animation/title-003.jpg" id="3_yo7wq"]
+[ext_resource type="Texture2D" uid="uid://i7fss6iv7ccl" path="res://Assets/title animation/title-004.jpg" id="4_whjjw"]
+[ext_resource type="Texture2D" uid="uid://dempbwawpe2oq" path="res://Assets/title animation/title-005.jpg" id="5_q8y15"]
+[ext_resource type="Texture2D" uid="uid://ddnnrnybsvdbn" path="res://Assets/title animation/title-006.jpg" id="6_k40b3"]
+[ext_resource type="Texture2D" uid="uid://b0ncu7864m7tr" path="res://Assets/title animation/title-007.jpg" id="7_73xgc"]
+[ext_resource type="Texture2D" uid="uid://2gc8fnng0vgj" path="res://Assets/title animation/title-008.jpg" id="8_oveyj"]
+[ext_resource type="Texture2D" uid="uid://dktl4d0r2e22g" path="res://Assets/title animation/title-009.jpg" id="9_d54vp"]
+[ext_resource type="FontFile" uid="uid://bhth8caglrb0a" path="res://UI/Isometra-Regular.ttf" id="11_yo7wq"]
+[ext_resource type="AudioStream" uid="uid://bel43avs8auxn" path="res://Music/TrailerTheme.mp3" id="12_whjjw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bl8mu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5olrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xc4vh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_yo7wq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_whjjw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_q8y15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_k40b3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_73xgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_oveyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d54vp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="TitleScreen" type="Control" unique_id=246848259]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xc4vh")
+
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=404879279]
+position = Vector2(573.00006, 323.00003)
+scale = Vector2(0.62777317, 0.62777317)
+sprite_frames = SubResource("SpriteFrames_bl8mu")
+frame_progress = 0.7007367
+
+[node name="Title" type="Label" parent="." unique_id=1066140960]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 125.0
+offset_right = 474.0
+offset_bottom = 332.0
+theme_override_colors/font_color = Color(1, 1, 0.8352941, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.12941177)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 100
+theme_override_fonts/font = ExtResource("11_yo7wq")
+theme_override_font_sizes/font_size = 54
+text = "Forgotten
+Kingdom"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=733601391]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 292.0
+offset_right = 297.0
+offset_bottom = 433.0
+
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=2112390855]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.8352941, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 0.8352941, 1)
+theme_override_colors/font_pressed_color = Color(0.44313726, 0.4627451, 0.27450982, 1)
+theme_override_colors/font_hover_color = Color(0.24706829, 0.24706829, 0.20253971, 1)
+theme_override_fonts/font = ExtResource("11_yo7wq")
+text = "Start game"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=865940277]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.8352941, 1)
+theme_override_colors/font_pressed_color = Color(0.44313726, 0.4627451, 0.27450982, 1)
+theme_override_colors/font_hover_color = Color(0.24705882, 0.24705882, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("11_yo7wq")
+text = "Quit
+"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1314756638]
+stream = ExtResource("12_whjjw")
+autoplay = true
+
+[node name="Fade" type="ColorRect" parent="." unique_id=216938177]
+layout_mode = 0
+offset_left = -50.0
+offset_top = -17.0
+offset_right = 1209.0
+offset_bottom = 682.0
+color = Color(0, 0, 0, 1)

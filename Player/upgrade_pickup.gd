@@ -27,6 +27,9 @@ enum UpgradeType {
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var label: Label = $Label
 
+# Sounds
+@onready var unlock_sound: AudioStreamPlayer2D = $UnlockSound
+
 var collected: bool = false
 var closing_tutorial: bool = false
 
@@ -207,6 +210,8 @@ func _on_body_entered(body: Node2D) -> void:
 		return
 
 	collected = true
+	unlock_sound.pitch_scale = randf_range(1, 1)
+	unlock_sound.play()
 
 	# This pickup must keep processing input
 	# while the rest of the game is paused.
