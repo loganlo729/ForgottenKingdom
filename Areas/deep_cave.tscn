@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dba77qlg8xqsk"]
 
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="1_npmc0"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="1_npmc0"]
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_v5onx"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="2_0yvv7"]
 [ext_resource type="Texture2D" uid="uid://1ftkv0pb1mpt" path="res://Assets/Cave Free/Demo/Tiles.png" id="3_6icyo"]
@@ -2481,68 +2481,94 @@ rotation = -3.1415925
 position = Vector2(-7.999999, -327.99997)
 rotation = -0.073303826
 
-[node name="Spike5" parent="Spike" unique_id=99631540 instance=ExtResource("8_05apr")]
+[node name="Spike5" parent="Spike" unique_id=99631540 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1264.0001, -624)
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike6" parent="Spike" unique_id=837981105 instance=ExtResource("8_05apr")]
+[node name="Spike6" parent="Spike" unique_id=837981105 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1440, -752)
 rotation = 3.1415927
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike9" parent="Spike" unique_id=2067165292 instance=ExtResource("8_05apr")]
+[node name="Spike9" parent="Spike" unique_id=2067165292 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1441, -943)
 rotation = 3.1415927
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike11" parent="Spike" unique_id=793194744 instance=ExtResource("8_05apr")]
+[node name="Spike11" parent="Spike" unique_id=793194744 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1445, -1154)
 rotation = 3.1415927
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike12" parent="Spike" unique_id=1441331323 instance=ExtResource("8_05apr")]
+[node name="Spike12" parent="Spike" unique_id=1441331323 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1448, -1408)
 rotation = 3.1415927
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike14" parent="Spike" unique_id=521878851 instance=ExtResource("8_05apr")]
+[node name="Spike14" parent="Spike" unique_id=521878851 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1440, -1696)
 rotation = 3.1415927
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike7" parent="Spike" unique_id=749188933 instance=ExtResource("8_05apr")]
+[node name="Spike7" parent="Spike" unique_id=749188933 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1313, -874)
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike8" parent="Spike" unique_id=1533368428 instance=ExtResource("8_05apr")]
+[node name="Spike8" parent="Spike" unique_id=1533368428 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1312, -1064)
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike10" parent="Spike" unique_id=38321051 instance=ExtResource("8_05apr")]
+[node name="Spike10" parent="Spike" unique_id=38321051 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1312, -1278)
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="Spike13" parent="Spike" unique_id=1158476219 instance=ExtResource("8_05apr")]
+[node name="Spike13" parent="Spike" unique_id=1158476219 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("8_05apr")]
 position = Vector2(1304, -1584)
+respawn_marker = NodePath("../../SpikeRespawn2")
 
-[node name="BigSpike" parent="." unique_id=1967584181 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike" parent="." unique_id=1967584181 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-1712, -1336)
+respawn_marker = NodePath("../SpikeRespawn")
 
-[node name="BigSpike2" parent="BigSpike" unique_id=1115888214 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike2" parent="BigSpike" unique_id=1115888214 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-168, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike4" parent="BigSpike" unique_id=2083724111 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike4" parent="BigSpike" unique_id=2083724111 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-336, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike5" parent="BigSpike" unique_id=444983003 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike5" parent="BigSpike" unique_id=444983003 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-504, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike3" parent="BigSpike" unique_id=92990114 instance=ExtResource("9_ulxbk")]
-position = Vector2(224, 0)
+[node name="BigSpike3" parent="BigSpike" unique_id=92990114 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
+position = Vector2(216, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike2" parent="." unique_id=1164738800 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike2" parent="." unique_id=1164738800 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-1920, -1696)
 rotation = 3.1415927
+respawn_marker = NodePath("../SpikeRespawn")
 
-[node name="BigSpike2" parent="BigSpike2" unique_id=1866486096 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike2" parent="BigSpike2" unique_id=1866486096 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-168, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike4" parent="BigSpike2" unique_id=2100885424 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike4" parent="BigSpike2" unique_id=2100885424 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-336, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike5" parent="BigSpike2" unique_id=1454368758 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike5" parent="BigSpike2" unique_id=1454368758 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(-504, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
 
-[node name="BigSpike3" parent="BigSpike2" unique_id=484491405 instance=ExtResource("9_ulxbk")]
+[node name="BigSpike3" parent="BigSpike2" unique_id=484491405 node_paths=PackedStringArray("respawn_marker") instance=ExtResource("9_ulxbk")]
 position = Vector2(224, 0)
+respawn_marker = NodePath("../../SpikeRespawn")
+
+[node name="SpikeRespawn" type="Marker2D" parent="." unique_id=1944799363]
+position = Vector2(-1208, -1336)
+
+[node name="SpikeRespawn2" type="Marker2D" parent="." unique_id=988786253]
+position = Vector2(-408, -80)
