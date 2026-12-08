@@ -20,37 +20,37 @@ var stages: Array = [
 			"You: What are these giant walls around us?",
 			"Chief: Those walls are what keep us alive, child.",
 			"Chief: They are magic, and they hide us from what hunts us.",
-			"Chief: But magic like that has a price. Many of our people sacrificed themselves to build them.",
+			"Chief: But magic like that has a price. Many of our people\nsacrificed themselves to build them.",
 			"Chief: Every stone is a life we honor."
 		]}
 	],
 	[
 		{"ask": "How is there light down here?", "answer": [
 			"You: How is there light down here?",
-			"Chief: There was already a deep cave here, with light shining into it.",
-			"Chief: When we raised the walls, we left an opening at the very top, just for the light.",
-			"Chief: The magic hides that opening from our hunter, so only the light passes through."
+			"Chief: There was already a deep cave here, with light\nshining into it.",
+			"Chief: When we raised the walls, we left an opening at the\nvery top, just for the light.",
+			"Chief: The magic hides that opening from our hunter, so\nonly the light passes through."
 		]}
 	],
 	[
 		{"ask": "Why are you all hiding down here?", "answer": [
 			"You: Why are you all hiding down here?",
 			"Chief: We are not hiding from the cold, child.",
-			"Chief: A demon hunted us. It sought the death of every one of us.",
-			"Chief: So we fled beneath the earth, where it could not find us."
+			"Chief: A demon hunted us. It sought the death of every\none of us.",
+			"Chief: So we fled beneath the earth, where it could not\nfind us."
 		]}
 	],
 		[
 		{"ask": "I killed the demon.", "answer": [
 			"You: Chief... the demon is dead.",
-			"You: I found the key, opened the great door, and fought it at the gate. In the end, it fell.",
+			"You: I found the key, opened the great door, and fought it at\nthe gate. In the end, it fell.",
 			"Chief: ...What did you say, child?",
 			"Chief: Then the sacrifices were not in vain.",
-			"Chief: You have freed us. The last of our people can finally leave the underground.",
+			"Chief: You have freed us. The last of our people can finally\nleave the underground.",
 			"Chief: We will see the sun again because of you.",
-			"Chief: Now we can return to the surface and rebuild our homes.",
-			"Chief: Our children will grow up under open skies, not stone walls.",
-			"Chief: We will plant fields, light fires, and live in peace once more.",
+			"Chief: Now we can return to the surface and rebuild\nour homes.",
+			"Chief: Our children will grow up under open skies, not stone\nwalls.",
+			"Chief: We will plant fields, light fires, and live in peace once\nmore.",
 			"Chief: Thank you, child. Our people will never forget you."
 		]}
 	],

@@ -266,6 +266,10 @@ func move_toward_target(delta: float) -> void:
 		target_position
 	)
 
+	# Flip sprite based on movement direction.
+	if abs(direction.x) > 0.01:
+		sprite.flip_h = direction.x > 0
+
 	var desired_velocity = direction * fly_speed
 
 	velocity = velocity.move_toward(

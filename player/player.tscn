@@ -9,12 +9,14 @@
 [ext_resource type="Texture2D" uid="uid://dtuix4r5cvn8e" path="res://Assets/Knight 2D Pixel Art/Knight 2D Pixel Art/Sprites/without_outline/RUN.png" id="4_8g4oa"]
 [ext_resource type="Texture2D" uid="uid://cmppl6qs7ib0u" path="res://Assets/Knight 2D Pixel Art/Knight 2D Pixel Art/Sprites/without_outline/ATTACK 3.png" id="4_s1rgi"]
 [ext_resource type="Texture2D" uid="uid://c280ytairxod5" path="res://Assets/Knight 2D Pixel Art/Knight 2D Pixel Art/Sprites/without_outline/DEFEND.png" id="5_j23h2"]
+[ext_resource type="Texture2D" uid="uid://bhwnuxiajs8t4" path="res://Assets/Knight 2D Pixel Art/Knight 2D Pixel Art/Sprites/without_outline/RANGED ATTACK 1.png" id="8_7v5gs"]
 [ext_resource type="Texture2D" uid="uid://baceodbxdd5kt" path="res://Assets/bullet/bullet.png" id="10_x3vf3"]
 [ext_resource type="Texture2D" uid="uid://5e2q73nmnm4p" path="res://Assets/bullet/nothing.png" id="11_apopc"]
-[ext_resource type="Texture2D" uid="uid://67xbmewqx20r" path="res://Assets/Torch/Torch_Sheet.png" id="12_5wa8t"]
 [ext_resource type="Script" uid="uid://cx73qmijl8ipk" path="res://Player/camera.gd" id="12_p7tob"]
+[ext_resource type="Texture2D" uid="uid://d0uvntndvdsk2" path="res://Assets/Torch/Torchy_Sheet.png" id="14_7v5gs"]
 [ext_resource type="AudioStream" uid="uid://dwardx54l0kc1" path="res://Sounds/sound_sword.mp3" id="14_dm7nj"]
 [ext_resource type="AudioStream" uid="uid://del67uoi6dmns" path="res://Sounds/sound_damage.mp3" id="15_3mea3"]
+[ext_resource type="AudioStream" uid="uid://dseg5y3ripe1" path="res://Sounds/sound_projectile.mp3" id="17_8sa4y"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gv3fu"]
 atlas = ExtResource("2_6ysni")
@@ -154,6 +156,26 @@ region = Rect2(288, 0, 96, 84)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ps8ct"]
 atlas = ExtResource("3_ddoul")
+region = Rect2(384, 0, 96, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqgfh"]
+atlas = ExtResource("8_7v5gs")
+region = Rect2(0, 0, 96, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e03cv"]
+atlas = ExtResource("8_7v5gs")
+region = Rect2(96, 0, 96, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xehjw"]
+atlas = ExtResource("8_7v5gs")
+region = Rect2(192, 0, 96, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27xwf"]
+atlas = ExtResource("8_7v5gs")
+region = Rect2(288, 0, 96, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_808i2"]
+atlas = ExtResource("8_7v5gs")
 region = Rect2(384, 0, 96, 84)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7uipr"]
@@ -359,6 +381,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_sqgfh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e03cv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xehjw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27xwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_808i2")
+}],
+"loop": 2,
+"name": &"ranged",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_7uipr")
 }, {
 "duration": 1.0,
@@ -497,10 +539,10 @@ animations = [{
 "texture": SubResource("AtlasTexture_o28un")
 }, {
 "duration": 1.0,
-"texture": ExtResource("11_apopc")
+"texture": SubResource("AtlasTexture_apopc")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_apopc")
+"texture": ExtResource("11_apopc")
 }],
 "loop": 0,
 "name": &"bullet",
@@ -525,31 +567,34 @@ colors = PackedColorArray(1, 1, 1, 1, 0.088269174, 0.088269174, 0.088269174, 1, 
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_apopc"]
 gradient = SubResource("Gradient_apopc")
+width = 90
+height = 86
 fill = 1
-fill_from = Vector2(0.52991456, 0.49287748)
+fill_from = Vector2(0.5036404, 0.50142455)
+fill_to = Vector2(0.89411765, 0.09233926)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1a3po"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r04tr"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(32, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vuo2u"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(64, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8agqw"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(0, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ustk3"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(32, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1ylbe"]
-atlas = ExtResource("12_5wa8t")
+atlas = ExtResource("14_7v5gs")
 region = Rect2(64, 32, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_gpweu"]
@@ -575,7 +620,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 5.0
+"speed": 15.0
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=1904947197 groups=["Player"]]
@@ -585,7 +630,7 @@ script = ExtResource("1_tok1r")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=235842596]
 sprite_frames = SubResource("SpriteFrames_bl8mu")
-animation = &"attack1"
+animation = &"ranged"
 offset = Vector2(0, -2.185)
 
 [node name="Bullet" type="AnimatedSprite2D" parent="AnimatedSprite2D" unique_id=580603803]
@@ -623,8 +668,8 @@ scale = Vector2(6.475, 1)
 shape = SubResource("RectangleShape2D_bl8mu")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=264930097]
-position = Vector2(18.999992, -24.750038)
-scale = Vector2(3.0937498, 2.5703113)
+position = Vector2(13.000004, -28.999996)
+scale = Vector2(3.8135417, 3.4799237)
 color = Color(1, 1, 0.44313726, 0.19215687)
 energy = 5.27
 texture = SubResource("GradientTexture2D_apopc")
@@ -638,6 +683,11 @@ sprite_frames = SubResource("SpriteFrames_gpweu")
 
 [node name="SwordSound" type="AudioStreamPlayer2D" parent="." unique_id=1453078687]
 stream = ExtResource("14_dm7nj")
+volume_db = -11.837
 
 [node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=207510717]
 stream = ExtResource("15_3mea3")
+
+[node name="ProjectileSound" type="AudioStreamPlayer2D" parent="." unique_id=723677123]
+stream = ExtResource("17_8sa4y")
+volume_db = -9.396

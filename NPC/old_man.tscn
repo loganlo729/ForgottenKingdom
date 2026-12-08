@@ -2,6 +2,17 @@
 
 [ext_resource type="Script" uid="uid://boksi03oexfof" path="res://NPC/old_man.gd" id="1_gncx2"]
 [ext_resource type="Texture2D" uid="uid://bb3fvbcs55gy5" path="res://Assets/Area1/GothicVania-town-files/PNG/spritesheets/oldman-idle.png" id="2_ew6fh"]
+[ext_resource type="Script" uid="uid://b2pe5aqjuaqbb" path="res://Scripts/light_flicker.gd" id="2_u7wv0"]
+[ext_resource type="FontFile" uid="uid://bhth8caglrb0a" path="res://UI/Isometra-Regular.ttf" id="4_u7wv0"]
+
+[sub_resource type="Gradient" id="Gradient_gncx2"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bl8mu"]
+gradient = SubResource("Gradient_gncx2")
+fill = 1
+fill_from = Vector2(0.5, 0.50427353)
+fill_to = Vector2(0.8717949, 0.7905983)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vlbio"]
 atlas = ExtResource("2_ew6fh")
@@ -42,8 +53,23 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_de2qa"]
 size = Vector2(56, 56)
 
+[sub_resource type="Theme" id="Theme_u7wv0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hfyrx"]
+font = ExtResource("4_u7wv0")
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_742ru"]
+font = ExtResource("4_u7wv0")
+font_size = 20
+
 [node name="OldMan" type="Area2D" unique_id=322616839]
 script = ExtResource("1_gncx2")
+
+[node name="Light Flicker" type="PointLight2D" parent="." unique_id=1658190505]
+energy = 1.55
+texture = SubResource("GradientTexture2D_bl8mu")
+script = ExtResource("2_u7wv0")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=215032055]
 sprite_frames = SubResource("SpriteFrames_dqw1c")
@@ -76,15 +102,18 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 0
+theme = SubResource("Theme_u7wv0")
 
 [node name="Text" type="Label" parent="DialogueBox/Panel" unique_id=310420808]
 layout_mode = 0
 offset_right = 72.0
 offset_bottom = 40.0
 theme_override_font_sizes/font_size = 30
+label_settings = SubResource("LabelSettings_hfyrx")
 horizontal_alignment = 1
 
 [node name="Hint" type="Label" parent="DialogueBox/Panel" unique_id=1398272633]
 layout_mode = 0
 offset_right = 64.0
 offset_bottom = 32.0
+label_settings = SubResource("LabelSettings_742ru")

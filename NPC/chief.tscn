@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dqthiwooiu228" path="res://NPC/chief.gd" id="1_nncle"]
 [ext_resource type="Texture2D" uid="uid://bb3fvbcs55gy5" path="res://Assets/Area1/GothicVania-town-files/PNG/spritesheets/oldman-idle.png" id="2_1xao1"]
+[ext_resource type="FontFile" uid="uid://bhth8caglrb0a" path="res://UI/Isometra-Regular.ttf" id="3_1xao1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d83as"]
 atlas = ExtResource("2_1xao1")
@@ -35,6 +36,18 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g5j81"]
 size = Vector2(26, 48)
 
+[sub_resource type="LabelSettings" id="LabelSettings_d83as"]
+font = ExtResource("3_1xao1")
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_8sa4y"]
+font = ExtResource("3_1xao1")
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_1xao1"]
+font = ExtResource("3_1xao1")
+font_size = 20
+
 [node name="Chief" type="Area2D" unique_id=1766720603]
 script = ExtResource("1_nncle")
 
@@ -50,6 +63,7 @@ shape = SubResource("RectangleShape2D_g5j81")
 offset_left = 16.0
 offset_top = -24.0
 offset_right = 80.0
+label_settings = SubResource("LabelSettings_d83as")
 
 [node name="DialogueBox" type="CanvasLayer" parent="." unique_id=579598884]
 
@@ -63,15 +77,17 @@ offset_right = 80.0
 [node name="Panel" type="Panel" parent="DialogueBox" unique_id=173227911]
 custom_minimum_size = Vector2(500, 100)
 custom_maximum_size = Vector2(-1, 150)
-offset_right = 500.0
-offset_bottom = 100.0
+offset_right = 815.0
+offset_bottom = 132.0
 
 [node name="Text" type="Label" parent="DialogueBox/Panel" unique_id=1548841593]
 layout_mode = 0
 offset_right = 72.0
 offset_bottom = 40.0
+label_settings = SubResource("LabelSettings_8sa4y")
 
 [node name="Hint" type="Label" parent="DialogueBox/Panel" unique_id=1398184277]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_1xao1")

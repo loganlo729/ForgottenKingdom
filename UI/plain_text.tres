@@ -1,0 +1,12 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://df723nagheco6"]
+
+[ext_resource type="FontFile" uid="uid://bhth8caglrb0a" path="res://UI/Isometra-Regular.ttf" id="1_t048h"]
+
+[resource]
+font = ExtResource("1_t048h")
+font_size = 20
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 0.83137256)
+shadow_offset = Vector2(1.1, 1.07)

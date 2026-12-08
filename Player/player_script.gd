@@ -30,7 +30,7 @@ const COMBO_WINDOW = 0.55
 const FINISHER_LUNGE_SPEED = 350.0
 
 # RANGED
-const RANGED_ATTACK_DURATION = 0.10
+const RANGED_ATTACK_DURATION = 0.40
 const RANGED_ATTACK_COOLDOWN = 0.6
 const RANGED_ATTACK_DAMAGE = 1
 
@@ -60,14 +60,17 @@ var beat_boss = false
 @onready var attack_box: Area2D = $BaseAttackBox
 @onready var ranged_attack_box: Area2D = $RangedAttackBox
 @onready var flashlight_light: PointLight2D = $PointLight2D
-@onready var torch_sprite: CanvasItem = $TorchSprite
+@onready var torch_sprite: AnimatedSprite2D = $TorchSprite
 
+# SOUNDS
 # SOUNDS
 @onready var sword_sound: AudioStreamPlayer2D = $SwordSound
 @onready var damage_sound: AudioStreamPlayer2D = $DamageSound
+@onready var projectile_sound: AudioStreamPlayer2D = $ProjectileSound
 
 # FLASHLIGHT
 var flashlight_on: bool = false
+var flashlight_unlocked: bool = false
 
 # DASH VARIABLES
 var is_dashing = false
@@ -201,6 +204,9 @@ func _on_upgrade_unlocked(upgrade_name: String) -> void:
 
 		"wall_jump":
 			wall_jump_lock_left = 0.0
+			
+		"torchy":
+			flashlight_unlocked = true
 
 
 # --------------------------------
@@ -259,6 +265,11 @@ func _physics_process(delta: float) -> void:
 			flashlight_on = not flashlight_on
 			flashlight_light.enabled = flashlight_on
 			torch_sprite.visible = flashlight_on
+
+			if flashlight_on:
+				torch_sprite.play("default")
+			else:
+				torch_sprite.stop()
 
 	var on_floor = is_on_floor()
 	var on_wall = is_on_wall()
@@ -475,7 +486,7 @@ func _physics_process(delta: float) -> void:
 		if can_attack:
 			is_attacking = true
 			attack_time_left = ATTACK_DURATION
-			sword_sound.pitch_scale = randf_range(0.9, 1.1)
+			sword_sound.pitch_scale = randf_range(0.5, 1.1)
 			sword_sound.play()
 
 			velocity.x = 0.0
@@ -539,16 +550,19 @@ func _physics_process(delta: float) -> void:
 	# --------------------------------
 
 	if Input.is_action_just_pressed("ranged_attack") \
-	and not is_dashing \
-	and not is_attacking \
-	and not is_ranged_attacking \
-	and ranged_cooldown_left <= 0.0:
+		and not is_dashing \
+		and not is_attacking \
+		and not is_ranged_attacking \
+		and ranged_cooldown_left <= 0.0:
 
-		is_ranged_attacking = true
-		ranged_attack_time_left = RANGED_ATTACK_DURATION
-		ranged_cooldown_left = RANGED_ATTACK_COOLDOWN
-		ranged_hit_targets.clear()
-		ranged_attack_box.monitoring = true
+			is_ranged_attacking = true
+			ranged_attack_time_left = RANGED_ATTACK_DURATION
+			ranged_cooldown_left = RANGED_ATTACK_COOLDOWN
+			ranged_hit_targets.clear()
+			ranged_attack_box.monitoring = true
+
+			projectile_sound.pitch_scale = randf_range(0.9, 1.1)
+			projectile_sound.play()
 
 	# --------------------------------
 	# MOVEMENT
@@ -593,7 +607,10 @@ func _physics_process(delta: float) -> void:
 	# ANIMATIONS
 	# --------------------------------
 
-	if parry_feedback_left > 0.0:
+	if is_ranged_attacking:
+		sprite.play("ranged")
+
+	elif parry_feedback_left > 0.0:
 		if sprite.sprite_frames.has_animation("parry"):
 			sprite.play("parry")
 		else:
@@ -678,8 +695,10 @@ func take_damage(
 				parry_feedback_left = PARRY_FEEDBACK_DURATION
 				velocity.x = 0.0
 
+				damage_sound.pitch_scale = randf_range(1.8, 2.2)
+				damage_sound.play()
+
 				attacker.on_parried()
-				print("PERFECT PARRY!")
 				return
 
 			# Regular block: no health lost, but no stun.

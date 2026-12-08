@@ -56,32 +56,12 @@
 [ext_resource type="Texture2D" uid="uid://pyk4fugx3k8r" path="res://Assets/boss_demon_slime_FREE_v1.0/individual sprites/05_demon_death/demon_death_20.png" id="36_ggtys"]
 [ext_resource type="Texture2D" uid="uid://dhns6spkpue7u" path="res://Assets/boss_demon_slime_FREE_v1.0/individual sprites/05_demon_death/demon_death_21.png" id="37_6ljfa"]
 [ext_resource type="Texture2D" uid="uid://dnos0i080j84i" path="res://Assets/boss_demon_slime_FREE_v1.0/individual sprites/05_demon_death/demon_death_22.png" id="38_f4l5w"]
+[ext_resource type="AudioStream" uid="uid://ccqrii0u5p70n" path="res://Music/demonsound.mp3" id="57_b1e5i"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_br2c3"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_2alwf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_5863p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_4664v")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_jsd4d")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_spq1f")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_j84kj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_c1e5p")
-}, {
-"duration": 1.0,
 "texture": ExtResource("9_7peq7")
 }, {
 "duration": 1.0,
@@ -101,13 +81,10 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("15_pe0no")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_rjebd")
 }],
-"loop": 1,
+"loop": 2,
 "name": &"attack",
-"speed": 12.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -155,9 +132,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_rjebd")
 }],
-"loop": 1,
+"loop": 2,
 "name": &"attack2",
-"speed": 12.0
+"speed": 30.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -255,27 +232,6 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_2alwf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_5863p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_4664v")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_jsd4d")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_spq1f")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_j84kj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_c1e5p")
-}, {
-"duration": 1.0,
 "texture": ExtResource("9_7peq7")
 }, {
 "duration": 1.0,
@@ -299,9 +255,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_rjebd")
 }],
-"loop": 1,
+"loop": 2,
 "name": &"slam",
-"speed": 10.0
+"speed": 30.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -363,9 +319,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("22_jvnv0")
 }],
-"loop": 1,
+"loop": 2,
 "name": &"windup",
-"speed": 6.0
+"speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qa152"]
@@ -383,7 +339,7 @@ ending_level = "uid://buhdedmelgctu"
 position = Vector2(0, -59)
 scale = Vector2(1.61, 1.61)
 sprite_frames = SubResource("SpriteFrames_br2c3")
-animation = &"windup"
+animation = &"attack"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1396525044]
 position = Vector2(2, 12)
@@ -396,10 +352,26 @@ collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=583037440]
 position = Vector2(1, 13)
+scale = Vector2(1.075, 1.09)
 shape = SubResource("RectangleShape2D_6gnt7")
 
 [node name="HealthBar" type="ProgressBar" parent="." unique_id=1469701047]
+visible = false
 offset_left = -84.0
 offset_top = -90.0
 offset_right = 86.0
 offset_bottom = -63.0
+
+[node name="SliceSound" type="AudioStreamPlayer2D" parent="." unique_id=1515160174]
+
+[node name="HurtSound" type="AudioStreamPlayer2D" parent="." unique_id=1668975072]
+
+[node name="ChargeSound" type="AudioStreamPlayer2D" parent="." unique_id=1635892854]
+stream = ExtResource("57_b1e5i")
+volume_db = -11.397
+pitch_scale = 1.22
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=147281678]
+stream = ExtResource("57_b1e5i")
+volume_db = -4.274
+pitch_scale = 0.89

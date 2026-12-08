@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://brbnpeg8dlaq2" path="res://Scripts/ChurchExit.gd" id="6_gdfvj"]
 [ext_resource type="PackedScene" uid="uid://6a3vbrpyab6h" path="res://Enemy/boar.tscn" id="7_gdfvj"]
 [ext_resource type="PackedScene" uid="uid://bml3uqy6lo5ew" path="res://Player/UpgradePickup.tscn" id="7_wvyxl"]
+[ext_resource type="PackedScene" uid="uid://b372k0c1bqp4t" path="res://Enemy/bat.tscn" id="9_7bh03"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fxxpr"]
 texture = ExtResource("1_tbo14")
@@ -3676,3 +3677,24 @@ position = Vector2(272, 752)
 
 [node name="Boar" parent="." unique_id=1556071156 instance=ExtResource("7_gdfvj")]
 position = Vector2(539, 737)
+
+[node name="Bat" parent="." unique_id=656914240 instance=ExtResource("9_7bh03")]
+position = Vector2(1922, 620)
+
+[node name="Bat2" parent="." unique_id=1583347400 instance=ExtResource("9_7bh03")]
+position = Vector2(1727, 547)
+
+[node name="Bat3" parent="." unique_id=252943496 instance=ExtResource("9_7bh03")]
+position = Vector2(1571, 626)
+
+[node name="Bat4" parent="." unique_id=555656917 instance=ExtResource("9_7bh03")]
+position = Vector2(1416, 567)
+
+[node name="Bat5" parent="." unique_id=1712162445 instance=ExtResource("9_7bh03")]
+position = Vector2(1590, 541)
+
+[node name="Bat6" parent="." unique_id=1592378154 instance=ExtResource("9_7bh03")]
+position = Vector2(1763, 621)
+
+[node name="Bat7" parent="." unique_id=1919982329 instance=ExtResource("9_7bh03")]
+position = Vector2(1957, 537)

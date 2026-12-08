@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b2cls4cd6d2r8"]
 
-[ext_resource type="Script" uid="uid://csm1557wmy2rk" path="res://Enemy/bomb_bird.gd" id="1_ybg8i"]
+[ext_resource type="Script" uid="uid://csm1557wmy2rk" path="res://Enemy/bee.gd" id="1_ybg8i"]
 [ext_resource type="Texture2D" uid="uid://bxyky8yp7qxu0" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Mob/Small Bee/Hit/Hit-Sheet.png" id="2_26u7x"]
 [ext_resource type="Texture2D" uid="uid://bf6w5nds66e1i" path="res://Assets/Enemy_Galore_I/Bat/Bat_Death_FX.png" id="3_pp076"]
 [ext_resource type="Texture2D" uid="uid://kmdm63f1wlv5" path="res://Assets/Area1/Legacy-Fantasy_-_High_Forest_2.0/Legacy-Fantasy - High Forest 2.3/Mob/Small Bee/Fly/Fly-Sheet.png" id="4_st3n8"]
@@ -124,7 +124,7 @@ radius = 17.029387
 [sub_resource type="CircleShape2D" id="CircleShape2D_3jjan"]
 radius = 14.0
 
-[node name="BombBird" type="CharacterBody2D" unique_id=656914240]
+[node name="Bee" type="CharacterBody2D" unique_id=656914240]
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_ybg8i")

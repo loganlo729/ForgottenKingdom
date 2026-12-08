@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://u6sg5krlmcie"]
 
+[ext_resource type="AudioStream" uid="uid://cbj668q70nuv4" path="res://Music/finalbosstheme.mp3" id="1_7t6k5"]
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_b3pw4"]
 [ext_resource type="Script" uid="uid://dqq136f1bfmtd" path="res://Areas/boss_ground.gd" id="1_i1f5r"]
 [ext_resource type="PackedScene" uid="uid://22p3pkmqgbpi" path="res://big_spike.tscn" id="1_qa152"]
@@ -8,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bwsgmv138y6hv" path="res://Assets/hell/hell_background.png" id="4_b3pw4"]
 [ext_resource type="Texture2D" uid="uid://d1egr71jch3b5" path="res://Assets/hell/hell_floor.png" id="5_7t6k5"]
 [ext_resource type="Texture2D" uid="uid://88m7s8at2o63" path="res://Assets/hell/hell_wall.png" id="7_qa152"]
+[ext_resource type="Script" uid="uid://br8w2p51sgj5w" path="res://Areas/out_of_bounds_death.gd" id="8_08alu"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bl8mu"]
 
@@ -15,12 +17,17 @@
 size = Vector2(1152, 58.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_br2c3"]
-size = Vector2(80, 411)
+size = Vector2(99, 411)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gpweu"]
-size = Vector2(46.5, 397)
+size = Vector2(55.25, 397)
 
 [node name="BossArena" type="Node2D" unique_id=1038139850]
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=701895631]
+position = Vector2(976.36, -168)
+stream = ExtResource("1_7t6k5")
+autoplay = true
 
 [node name="BigSpike" parent="." unique_id=1967584181 instance=ExtResource("1_qa152")]
 position = Vector2(-287, -159.425)
@@ -68,24 +75,26 @@ position = Vector2(272, 29)
 scale = Vector2(1.440806, 0.7837838)
 texture = ExtResource("5_7t6k5")
 
-[node name="Area2D" type="StaticBody2D" parent="." unique_id=2074653926]
+[node name="Area2D" type="Area2D" parent="." unique_id=251929357]
 collision_layer = 15
 collision_mask = 15
+script = ExtResource("8_08alu")
 
 [node name="HellWall" type="Sprite2D" parent="Area2D" unique_id=58006891]
 position = Vector2(-432, -134)
 texture = ExtResource("7_qa152")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=762881039]
-position = Vector2(-345, -203)
+position = Vector2(-335.5, -203)
 shape = SubResource("RectangleShape2D_br2c3")
 
-[node name="Area2D2" type="StaticBody2D" parent="." unique_id=453698875]
+[node name="Area2D2" type="Area2D" parent="." unique_id=2082213794]
 collision_layer = 15
 collision_mask = 15
+script = ExtResource("8_08alu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=2114120808]
-position = Vector2(865, -197)
+position = Vector2(860.625, -197)
 shape = SubResource("RectangleShape2D_gpweu")
 
 [node name="HellWall2" type="Sprite2D" parent="Area2D2" unique_id=981856452]

@@ -2,7 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://bolgtjw6ucmdr" path="res://UI/ui_layer.tscn" id="1_3did2"]
 [ext_resource type="Script" uid="uid://c2kgb28wbkqq1" path="res://Areas/caves.gd" id="1_n2ijp"]
-[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/player.tscn" id="1_orut4"]
+[ext_resource type="PackedScene" uid="uid://dkxv0w0p8vm6x" path="res://Player/Player.tscn" id="1_orut4"]
+[ext_resource type="Texture2D" uid="uid://dvaabnfnr0hfy" path="res://Assets/skullsign.png" id="2_e31s2"]
 [ext_resource type="Texture2D" uid="uid://bqmkurpx03dih" path="res://Assets/images/Spritesheet_tileset.png" id="3_76oe4"]
 [ext_resource type="Texture2D" uid="uid://dfiqvcf1jvf2l" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/1.png" id="4_rfhru"]
 [ext_resource type="Texture2D" uid="uid://varkw3lib7fd" path="res://Assets/Area1/ch_02_world_building_foundations/forgotten_forest_example_tileset.png" id="5_n2ijp"]
@@ -12,7 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://1ftkv0pb1mpt" path="res://Assets/Cave Free/Demo/Tiles.png" id="6_trsk6"]
 [ext_resource type="Script" uid="uid://b1ed8br8d5nfn" path="res://Scripts/VolcanoEnter.gd" id="7_3did2"]
 [ext_resource type="Texture2D" uid="uid://dtjhxhycfo8iq" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/4.png" id="7_jjd1l"]
-[ext_resource type="PackedScene" uid="uid://b2cls4cd6d2r8" path="res://Enemy/bomb_bird.tscn" id="7_n2ijp"]
+[ext_resource type="PackedScene" uid="uid://b2cls4cd6d2r8" path="res://Enemy/bee.tscn" id="7_n2ijp"]
 [ext_resource type="Texture2D" uid="uid://dkg0dy3jtiuau" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/5.png" id="8_f27wq"]
 [ext_resource type="PackedScene" uid="uid://6a3vbrpyab6h" path="res://Enemy/boar.tscn" id="8_hcvdq"]
 [ext_resource type="Texture2D" uid="uid://v7x6n1ctv41d" path="res://Assets/Cave rocks or gems/Fantasy_Cave_Mine_All_Sizes/Cave_Mine_Assets/Resources_And_Discoveries/Crystals/Crystal_Clusters/128x128/6.png" id="9_2jsi4"]
@@ -12082,6 +12083,11 @@ size = Vector2(230.25, 31.25)
 [node name="Caves" type="Node2D" unique_id=1964911496]
 script = ExtResource("1_n2ijp")
 
+[node name="Skull_Sign" type="Sprite2D" parent="." unique_id=1945776221]
+z_index = 3
+position = Vector2(1700, 1188)
+texture = ExtResource("2_e31s2")
+
 [node name="UiLayer" parent="." unique_id=886883731 instance=ExtResource("1_3did2")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=531200072]
@@ -12164,7 +12170,7 @@ position = Vector2(1040, 1696)
 position = Vector2(910, 3211)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=550084166]
-color = Color(0.5027185, 0.50271857, 0.5027184, 1)
+color = Color(0.16849957, 0.11382079, 0.069840014, 1)
 
 [node name="UpgradePickup" parent="." unique_id=702739754 instance=ExtResource("10_hcvdq")]
 position = Vector2(288, 165)

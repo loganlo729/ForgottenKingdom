@@ -55,6 +55,10 @@ enum AttackType {
 # LEVEL CHANGE
 @export_file("*.tscn") var ending_level: String
 
+# SOUNDS
+@onready var charge_sound: AudioStreamPlayer2D = $ChargeSound
+@onready var death_sound: AudioStreamPlayer2D = $DeathSound
+
 # VARIABLES
 var health: int
 var player: Player = null
@@ -309,6 +313,9 @@ func begin_windup(attack_type: AttackType) -> void:
 		AttackType.CHARGE:
 			state_time = 0.6
 			sprite.modulate = Color(1.0, 0.35, 0.25)
+
+			charge_sound.pitch_scale = randf_range(1.25, 1.40)
+			charge_sound.play()
 		AttackType.SLAM:
 			state_time = 0.8
 			sprite.modulate = Color(0.8, 0.45, 1.0)
@@ -590,14 +597,18 @@ func update_sprite_bob(delta: float) -> void:
 # --------------------------------
 
 func die() -> void:
-	player.beat_boss = true
 	if is_dead:
 		return
 
 	is_dead = true
+	player.beat_boss = true
 	state = State.DEAD
 	attack_active = false
 	velocity = Vector2.ZERO
+
+	charge_sound.stop()
+	death_sound.pitch_scale = 0.85
+	death_sound.play()
 
 	if flash_tween and flash_tween.is_running():
 		flash_tween.kill()

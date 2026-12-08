@@ -237,3 +237,4 @@ position = Vector2(-31.557, 0)
 
 [node name="ChargeSound" type="AudioStreamPlayer2D" parent="." unique_id=373034290]
 stream = ExtResource("6_nu06q")
+volume_db = -10.992

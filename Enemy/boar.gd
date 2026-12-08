@@ -30,6 +30,11 @@ const DEATH_DELAY = 0.4
 # Sounds
 @onready var charge_sound: AudioStreamPlayer2D = $ChargeSound
 
+@onready var hurt_shape: CollisionShape2D = $HurtBox/CollisionShape2D
+
+@onready var base_hurt_box_x: float = hurt_box.position.x
+@onready var base_hurt_shape_x: float = hurt_shape.position.x
+
 var current_state: State = State.IDLE
 var facing_direction: int = -1
 var wander_direction: int = -1
@@ -78,8 +83,6 @@ func _physics_process(delta: float) -> void:
 		State.WINDUP:
 			velocity.x = 0
 			sprite.play("windup")
-			charge_sound.pitch_scale = randf_range(0.9, 1.1)
-			charge_sound.play()
 
 		State.CHARGE:
 			velocity.x = facing_direction * CHARGE_SPEED
@@ -167,15 +170,15 @@ func update_facing(dir: int) -> void:
 
 	sprite.flip_h = (dir == 1)
 
-	# Flip vision ray
+	# Flip vision ray.
 	vision_ray.target_position.x = abs(vision_ray.target_position.x) * dir
 
-	# Flip ground detection ray
+	# Flip ground detection ray.
 	ground_ray.position.x = abs(ground_ray.position.x) * dir
 
-	# Flip hurtbox position
-	hurt_box.position.x = abs(hurt_box.position.x) * dir
-
+	# Mirror attack box and collision shape.
+	hurt_box.position.x = base_hurt_box_x * -dir
+	hurt_shape.position.x = base_hurt_shape_x * -dir
 
 # --------------------------------
 # PLAYER DETECTION
@@ -195,6 +198,8 @@ func check_for_player() -> void:
 
 
 func start_charge_sequence() -> void:
+	charge_sound.pitch_scale = randf_range(0.9, 1.1)
+	charge_sound.play()
 	set_state(State.WINDUP, WINDUP_TIME)
 
 
