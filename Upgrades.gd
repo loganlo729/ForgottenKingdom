@@ -27,7 +27,7 @@ func unlock(upgrade_name: String) -> void:
 		"long_sword":
 			has_long_sword = true
 		"torchy":
-			has_long_sword = true
+			has_torchy = true
 		_:
 			push_warning("Unknown upgrade: " + upgrade_name)
 			return
